@@ -20,3 +20,7 @@
 - RDF 기반 질의: Apache Jena Fuseki 등에 `seowondeungrok.ttl`을 로드한 뒤 SPARQL 질의를 실행할 수 있습니다.
 - 표 형식 검토: `nodes.csv`, `links.csv`, `links_all.csv`를 엑셀, 구글 스프레드시트, Python 등에서 열어 개체와 관계를 확인할 수 있습니다.
 - 문건 원문 확인: `node_texts.csv`를 사용하면 문건 원문을 별도로 확인할 수 있습니다.
+
+## 변경 기록
+
+2026-09-07 공개 이후 데이터를 고친 내역은 `CHANGELOG.md`에 날짜순으로 적습니다. `analysis/` 폴더의 질의 결과는 학위논문 기준이며, 이후 수정이 질의 결과에 주는 영향도 `CHANGELOG.md`에 적습니다.

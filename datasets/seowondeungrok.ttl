@@ -96,6 +96,14 @@ seowon:hasRegion rdf:type owl:ObjectProperty ;
                             "소재지역"@ko .
 
 
+###  http://dh.aks.ac.kr/ontologies/seowondeungrok#isJointlyEnshrinedBy
+seowon:isJointlyEnshrinedBy rdf:type owl:ObjectProperty ;
+                            rdfs:domain seowon:Person ;
+                            rdfs:range seowon:Act ;
+                            rdfs:comment "특정 인물이 다른 서원·사우에서 옮겨 와 합향된 사실이 청원 행위에 기록되는 관계 속성 (jointlyEnshrines의 역관계)"@ko ;
+                            rdfs:label "합향되다"@ko .
+
+
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#isPetitionedForEnshrinementBy
 seowon:isPetitionedForEnshrinementBy rdf:type owl:ObjectProperty ;
                                      owl:inverseOf seowon:petitionsForEnshrinementOf ;
@@ -124,6 +132,15 @@ seowon:partOfEvent rdf:type owl:ObjectProperty ;
                    rdfs:domain seowon:Act ;
                    rdfs:range seowon:Event ;
                    rdfs:label "(사건에)속하다"@ko .
+
+
+###  http://dh.aks.ac.kr/ontologies/seowondeungrok#jointlyEnshrines
+seowon:jointlyEnshrines rdf:type owl:ObjectProperty ;
+                        owl:inverseOf seowon:isJointlyEnshrinedBy ;
+                        rdfs:domain seowon:Act ;
+                        rdfs:range seowon:Person ;
+                        rdfs:comment "다른 서원·사우의 위판을 옮겨 와 함께 제향(합향)하게 된 인물을, 그 사실을 기록한 청원 행위에 잇는 관계 속성"@ko ;
+                        rdfs:label "합향하다"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#petitionsForEnshrinementOf
@@ -3452,6 +3469,7 @@ seowon:FD3 rdf:type owl:NamedIndividual ,
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#FD30
 seowon:FD30 rdf:type owl:NamedIndividual ,
                      seowon:Event ;
+            seowon:concernsSeowon seowon:S024 ;
             seowon:eventGroup seowon:Petition ;
             seowon:eventType seowon:Foundation ;
             seowon:hasAction seowon:FD30_Pet1 ,
@@ -3942,6 +3960,7 @@ seowon:FD8_Pet1 rdf:type owl:NamedIndividual ,
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#FD9
 seowon:FD9 rdf:type owl:NamedIndividual ,
                     seowon:Event ;
+           seowon:concernsSeowon seowon:S188 ;
            seowon:eventGroup seowon:Petition ;
            seowon:eventType seowon:Foundation ;
            seowon:hasAction seowon:FD9_Pet1 ;
@@ -4432,6 +4451,7 @@ seowon:P0028 rdf:type owl:NamedIndividual ,
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0029
 seowon:P0029 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
+             seowon:isJointlyEnshrinedBy seowon:RD51_Pet3 ;
              seowon:isPetitionedForEnshrinementBy seowon:AE13_Pet1 ,
                                                   seowon:AE48_Pet1 ,
                                                   seowon:AE48_Pet1b ,
@@ -4769,8 +4789,8 @@ seowon:P0048 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
              seowon:isPetitionedForEnshrinementBy seowon:FD9_Pet1 ,
                                                   seowon:RD6_Pet1 ;
-             seowon:hanjaName "金俊" ;
-             rdfs:label "김준(金俊)"@ko .
+             seowon:hanjaName "金浚" ;
+             rdfs:label "김준(金浚)"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0049
@@ -5145,6 +5165,7 @@ seowon:P0077 rdf:type owl:NamedIndividual ,
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0078
 seowon:P0078 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
+             seowon:isJointlyEnshrinedBy seowon:RD51_Pet3 ;
              seowon:isPetitionedForEnshrinementBy seowon:AE48_Pet1 ,
                                                   seowon:AE48_Pet1a ,
                                                   seowon:RD23_Pet1 ,
@@ -5519,19 +5540,6 @@ seowon:P0107 rdf:type owl:NamedIndividual ,
              seowon:hanjaName "李時稷" ;
              seowon:lifeSpan "1572~1637" ;
              rdfs:label "이시직(李時稷, 1572-1637)"@ko .
-
-
-###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0108
-seowon:P0108 rdf:type owl:NamedIndividual ,
-                      seowon:Person ;
-             seowon:isPetitionedForEnshrinementBy seowon:RD46_Pet1 ,
-                                                  seowon:RD5_Pet1 ;
-             seowon:birthYear 1622 ;
-             seowon:deathYear 1692 ;
-             seowon:externalURL "https://encykorea.aks.ac.kr/Article/E0042204"^^xsd:anyURI ;
-             seowon:hanjaName "尹堦" ;
-             seowon:lifeSpan "1622~1692" ;
-             rdfs:label "윤계(尹堦, 1622-1692)"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0109
@@ -8349,7 +8357,9 @@ seowon:P0345 rdf:type owl:NamedIndividual ,
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0346
 seowon:P0346 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
-             seowon:isPetitionedForEnshrinementBy seowon:FD34_Pet1 ;
+             seowon:isPetitionedForEnshrinementBy seowon:FD34_Pet1 ,
+                                                  seowon:RD46_Pet1 ,
+                                                  seowon:RD5_Pet1 ;
              seowon:hanjaName "尹棨" ;
              rdfs:label "윤계(尹棨)"@ko .
 
@@ -9891,7 +9901,7 @@ seowon:RD132_Pet1 rdf:type owl:NamedIndividual ,
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#RD133
 seowon:RD133 rdf:type owl:NamedIndividual ,
                       seowon:Event ;
-             seowon:concernsSeowon seowon:S049 ;
+             seowon:concernsSeowon seowon:S136 ;
              seowon:eventGroup seowon:Petition ;
              seowon:eventType seowon:RoyalDesignation ;
              seowon:hasAction seowon:RD133_Pet1 ;
@@ -12749,7 +12759,7 @@ seowon:RD46_Pet1 rdf:type owl:NamedIndividual ,
                  seowon:isRecordedIn seowon:doc_16690314b ;
                  seowon:partOfEvent seowon:RD46 ;
                  seowon:petitionsForEnshrinementOf seowon:P0011 ,
-                                                   seowon:P0108 ,
+                                                   seowon:P0346 ,
                                                    seowon:P0157 ;
                  rdfs:label "청액46_청원1"@ko .
 
@@ -12910,6 +12920,8 @@ seowon:RD51_Pet3 rdf:type owl:NamedIndividual ,
                  seowon:follows seowon:RD51_Pet2 ;
                  seowon:hasPetitionResult seowon:Approved ;
                  seowon:isRecordedIn seowon:doc_16851105a ;
+                 seowon:jointlyEnshrines seowon:P0029 ,
+                                         seowon:P0078 ;
                  seowon:partOfEvent seowon:RD51 ;
                  seowon:petitionsForEnshrinementOf seowon:P0064 ,
                                                    seowon:P0117 ,
@@ -13232,7 +13244,7 @@ seowon:RD5_Pet1 rdf:type owl:NamedIndividual ,
                                                   seowon:P0105 ,
                                                   seowon:P0106 ,
                                                   seowon:P0107 ,
-                                                  seowon:P0108 ,
+                                                  seowon:P0346 ,
                                                   seowon:P0109 ,
                                                   seowon:P0110 ;
                 rdfs:label "청액5_청원1"@ko .
