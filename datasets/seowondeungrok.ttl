@@ -8254,6 +8254,7 @@ seowon:P0331 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
              seowon:birthYear 1471 ;
              seowon:deathYear 1498 ;
+             seowon:externalURL "https://encykorea.aks.ac.kr/Article/E0044249"^^xsd:anyURI ;
              seowon:hanjaName "李穆" ;
              seowon:lifeSpan "1471~1498" ;
              rdfs:label "이목(李穆, 1471-1498)"@ko .
@@ -8264,6 +8265,7 @@ seowon:P0332 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
              seowon:birthYear 1497 ;
              seowon:deathYear 1579 ;
+             seowon:externalURL "https://encykorea.aks.ac.kr/Article/E0029467"^^xsd:anyURI ;
              seowon:hanjaName "成運" ;
              seowon:lifeSpan "1497~1579" ;
              rdfs:label "성운(成運, 1497-1579)"@ko .
@@ -8272,6 +8274,7 @@ seowon:P0332 rdf:type owl:NamedIndividual ,
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0333
 seowon:P0333 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
+             seowon:externalURL "https://encykorea.aks.ac.kr/Article/E0029661"^^xsd:anyURI ;
              seowon:hanjaName "成忠" ;
              rdfs:label "성충(成忠)"@ko .
 
@@ -8279,6 +8282,7 @@ seowon:P0333 rdf:type owl:NamedIndividual ,
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0334
 seowon:P0334 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
+             seowon:externalURL "https://encykorea.aks.ac.kr/Article/E0066022"^^xsd:anyURI ;
              seowon:hanjaName "興首" ;
              rdfs:label "흥수(興首)"@ko .
 
@@ -8288,6 +8292,7 @@ seowon:P0335 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
              seowon:isPetitionedForEnshrinementBy seowon:RD156_Pet1 ;
              seowon:deathYear 660 ;
+             seowon:externalURL "https://encykorea.aks.ac.kr/Article/E0003142"^^xsd:anyURI ;
              seowon:hanjaName "階伯" ;
              seowon:lifeSpan "?~660" ;
              rdfs:label "계백(階伯, ?-660)"@ko .
@@ -8320,6 +8325,7 @@ seowon:P0338 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
              seowon:birthYear 1517 ;
              seowon:deathYear 1580 ;
+             seowon:externalURL "https://encykorea.aks.ac.kr/Article/E0063097"^^xsd:anyURI ;
              seowon:hanjaName "許曄" ;
              seowon:lifeSpan "1517~1580" ;
              rdfs:label "허엽(許曄, 1517-1580)"@ko .
