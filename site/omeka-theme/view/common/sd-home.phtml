@@ -1,0 +1,18 @@
+<?php
+$escape = $this->plugin('escapeHtml');
+$bust = function ($f) { $u = $this->assetUrl($f); return $u . (strpos($u, '?') === false ? '?' : '&') . 't=' . @filemtime(dirname(__DIR__, 2) . '/asset/' . $f); };
+$this->headLink()->appendStylesheet('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css');
+$this->headScript()->appendFile('https://unpkg.com/leaflet@1.9.4/dist/leaflet.js');
+$this->headScript()->appendFile($bust('js/sd-home.js'));
+?>
+<div class="sd-home">
+  <div id="sd-map" class="sd-map" aria-label="서원 지도"
+       data-shape="<?php echo $escape($bust('data/korea-8do.geojson')); ?>"
+       data-list="<?php echo $escape($bust('data/seowon-list.json')); ?>"
+       data-graph="<?php echo $escape($site->url() . '/page/seowon'); ?>"></div>
+  <section class="sd-intro">
+    <h1>서원등록 청원 이야기</h1>
+    <p class="sd-desc">이곳에서 서원등록에 기록된 청원 관련 내용을 살펴볼 수 있습니다. 서원을 설립하거나 사액과 추가배향을 요청하는 청원에 대하여 조선 조정의 승인 과정과 결과를 탐색해 볼 수 있습니다. 서원등록이 기록된 100년간 각 지역에 설립된 서원에서 어떤 인물을 배향하고자 청원했는지 그래프와 지도로 찾아볼 수 있습니다.</p>
+    <dl class="sd-stats" id="sd-stats"></dl>
+  </section>
+</div>

@@ -1,0 +1,22 @@
+<?php
+$isHome = $site->homepage() && $site->homepage()->id() === $page->id();
+$slug = $page->slug();
+$this->htmlElement('body')->appendAttribute('class', $pageBodyClass);
+if ($isHome) {
+    $this->htmlElement('body')->appendAttribute('class', 'sd-app sd-is-home');
+    echo $this->partial('common/sd-home', ['site' => $site]);
+    return;
+}
+if ($slug === 'seowon' || $slug === 'person') {
+    $this->htmlElement('body')->appendAttribute('class', 'sd-app sd-is-graph');
+    echo $this->partial('common/sd-graph', ['site' => $site, 'mode' => $slug]);
+    return;
+}
+$this->headLink()->appendStylesheet($this->assetUrl('css/page-blocks.css', 'Omeka'));
+$this->pageTitle($page->title(), 2);
+?>
+<?php $this->trigger('view.show.before'); ?>
+<div class="blocks sd-page">
+    <?php echo $this->content; ?>
+</div>
+<?php $this->trigger('view.show.after'); ?>

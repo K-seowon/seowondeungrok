@@ -1,0 +1,24 @@
+<?php
+$escape = $this->plugin('escapeHtml');
+$mode = isset($mode) ? $mode : 'seowon';
+$bust = function ($f) { $u = $this->assetUrl($f); return $u . (strpos($u, '?') === false ? '?' : '&') . 't=' . @filemtime(dirname(__DIR__, 2) . '/asset/' . $f); };
+$dir = function ($f) { return preg_replace('/X0000\.json.*$/', '', $this->assetUrl($f)); };
+$this->headScript()->appendFile($this->assetUrl('js/cytoscape.min.js'));
+?>
+<div class="sd-graph" id="sd-graph" data-mode="<?php echo $escape($mode); ?>"
+     data-graphs="<?php echo $escape($dir('data/graphs/X0000.json')); ?>"
+     data-people="<?php echo $escape($dir('data/people/X0000.json')); ?>"
+     data-geo="<?php echo $escape($bust('data/geo.json')); ?>"
+     data-seowon-url="<?php echo $escape($site->url() . '/page/seowon'); ?>"
+     data-person-url="<?php echo $escape($site->url() . '/page/person'); ?>">
+  <div id="cy"></div>
+  <p class="sd-msg" id="sd-msg" hidden></p>
+  <div class="info"><h2 id="swname"></h2><p id="swinfo"></p><div class="stats" id="swstats"></div></div>
+  <div class="legend" id="legend"></div>
+  <div class="tools">
+    <button id="bPeople" type="button" aria-pressed="true">인물 보기</button>
+    <button id="bFit" type="button">화면 맞춤</button>
+  </div>
+  <aside class="detail" id="detail" aria-label="상세정보"><div class="hd">상세정보<button type="button" id="dClose" aria-label="닫기">×</button></div><div class="bd" id="dBody"></div></aside>
+</div>
+<script src="<?php echo $escape($bust('js/sd-graph.js')); ?>"></script>
