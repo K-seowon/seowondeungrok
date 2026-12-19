@@ -8241,30 +8241,45 @@ seowon:P0329 rdf:type owl:NamedIndividual ,
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0330
 seowon:P0330 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
+             seowon:birthYear 1341 ;
+             seowon:deathYear 1371 ;
+             seowon:externalURL "https://encykorea.aks.ac.kr/Article/E0045902"^^xsd:anyURI ;
+             seowon:hanjaName "李存吾" ;
+             seowon:lifeSpan "1341~1371" ;
              rdfs:label "이존오(李存吾, 1341-1371)"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0331
 seowon:P0331 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
+             seowon:birthYear 1471 ;
+             seowon:deathYear 1498 ;
+             seowon:hanjaName "李穆" ;
+             seowon:lifeSpan "1471~1498" ;
              rdfs:label "이목(李穆, 1471-1498)"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0332
 seowon:P0332 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
+             seowon:birthYear 1497 ;
+             seowon:deathYear 1579 ;
+             seowon:hanjaName "成運" ;
+             seowon:lifeSpan "1497~1579" ;
              rdfs:label "성운(成運, 1497-1579)"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0333
 seowon:P0333 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
+             seowon:hanjaName "成忠" ;
              rdfs:label "성충(成忠)"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0334
 seowon:P0334 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
+             seowon:hanjaName "興首" ;
              rdfs:label "흥수(興首)"@ko .
 
 
@@ -8272,30 +8287,52 @@ seowon:P0334 rdf:type owl:NamedIndividual ,
 seowon:P0335 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
              seowon:isPetitionedForEnshrinementBy seowon:RD156_Pet1 ;
+             seowon:deathYear 660 ;
+             seowon:hanjaName "階伯" ;
+             seowon:lifeSpan "?~660" ;
              rdfs:label "계백(階伯, ?-660)"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0336
 seowon:P0336 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
+             seowon:birthYear 1298 ;
+             seowon:deathYear 1351 ;
+             seowon:externalURL "https://encykorea.aks.ac.kr/Article/E0043626"^^xsd:anyURI ;
+             seowon:hanjaName "李穀" ;
+             seowon:lifeSpan "1298~1351" ;
              rdfs:label "이곡(李穀, 1298-1351)"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0337
 seowon:P0337 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
+             seowon:birthYear 1489 ;
+             seowon:deathYear 1546 ;
+             seowon:externalURL "https://encykorea.aks.ac.kr/Article/E0027580"^^xsd:anyURI ;
+             seowon:hanjaName "徐敬德" ;
+             seowon:lifeSpan "1489~1546" ;
              rdfs:label "서경덕(徐敬德, 1489-1546)"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0338
 seowon:P0338 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
+             seowon:birthYear 1517 ;
+             seowon:deathYear 1580 ;
+             seowon:hanjaName "許曄" ;
+             seowon:lifeSpan "1517~1580" ;
              rdfs:label "허엽(許曄, 1517-1580)"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0339
 seowon:P0339 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
+             seowon:birthYear 1493 ;
+             seowon:deathYear 1564 ;
+             seowon:externalURL "https://encykorea.aks.ac.kr/Article/E0029400"^^xsd:anyURI ;
+             seowon:hanjaName "成守琛" ;
+             seowon:lifeSpan "1493~1564" ;
              rdfs:label "성수침(成守琛, 1493-1564)"@ko .
 
 

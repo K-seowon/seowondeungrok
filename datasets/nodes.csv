@@ -2029,16 +2029,16 @@ P0326,"최석정(崔錫鼎, 1646-1715)",Person,인물,http://dh.aks.ac.kr/ontolo
 P0327,"이세필(李世弼, 1642-1718)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0327,,,,,,,李世弼,1642,1718,1642~1718,,https://encykorea.aks.ac.kr/Article/E0044788
 P0328,"윤지완(尹趾完, 1635-1718)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0328,,,,,,,尹趾完,1635,1718,1635~1718,,https://encykorea.aks.ac.kr/Article/E0042598
 P0329,이술원(李述原),Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0329,,,,,,,李述原,,,,,
-P0330,"이존오(李存吾, 1341-1371)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0330,,,,,,,,,,,,
-P0331,"이목(李穆, 1471-1498)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0331,,,,,,,,,,,,
-P0332,"성운(成運, 1497-1579)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0332,,,,,,,,,,,,
-P0333,성충(成忠),Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0333,,,,,,,,,,,,
-P0334,흥수(興首),Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0334,,,,,,,,,,,,
-P0335,"계백(階伯, ?-660)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0335,,,,,,,,,,,,
-P0336,"이곡(李穀, 1298-1351)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0336,,,,,,,,,,,,
-P0337,"서경덕(徐敬德, 1489-1546)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0337,,,,,,,,,,,,
-P0338,"허엽(許曄, 1517-1580)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0338,,,,,,,,,,,,
-P0339,"성수침(成守琛, 1493-1564)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0339,,,,,,,,,,,,
+P0330,"이존오(李存吾, 1341-1371)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0330,,,,,,,李存吾,1341,1371,1341~1371,,https://encykorea.aks.ac.kr/Article/E0045902
+P0331,"이목(李穆, 1471-1498)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0331,,,,,,,李穆,1471,1498,1471~1498,,
+P0332,"성운(成運, 1497-1579)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0332,,,,,,,成運,1497,1579,1497~1579,,
+P0333,성충(成忠),Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0333,,,,,,,成忠,,,,,
+P0334,흥수(興首),Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0334,,,,,,,興首,,,,,
+P0335,"계백(階伯, ?-660)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0335,,,,,,,階伯,,660,?~660,,
+P0336,"이곡(李穀, 1298-1351)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0336,,,,,,,李穀,1298,1351,1298~1351,,https://encykorea.aks.ac.kr/Article/E0043626
+P0337,"서경덕(徐敬德, 1489-1546)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0337,,,,,,,徐敬德,1489,1546,1489~1546,,https://encykorea.aks.ac.kr/Article/E0027580
+P0338,"허엽(許曄, 1517-1580)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0338,,,,,,,許曄,1517,1580,1517~1580,,
+P0339,"성수침(成守琛, 1493-1564)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0339,,,,,,,成守琛,1493,1564,1493~1564,,https://encykorea.aks.ac.kr/Article/E0029400
 P0340,"정광필(鄭光弼, 1462-1538)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0340,,,,,,,鄭光弼,1462,1538,1462~1538,,
 P0341,"원호(元豪, 1533-1592)",Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0341,,,,,,,元豪,1533,1592,1533~1592,,
 P0342,박소(朴紹),Person,인물,http://dh.aks.ac.kr/ontologies/seowondeungrok#P0342,,,,,,,朴紹,,,,,
