@@ -17177,7 +17177,7 @@ seowon:doc_16420728a rdf:type owl:NamedIndividual ,
 傳曰書院從祀似不當任意爲之該曹何如是回 啓耶""" ;
                      seowon:reignMonarch "인조" ;
                      seowon:reignYear 20 ;
-                     seowon:reignYearLabel "인조 20년 (1642년)" ;
+                     seowon:reignYearLabel "인조20년 (1642년)" ;
                      seowon:sexagenaryYear "壬午" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0010_010_0010" ;
                      rdfs:label "문건16420728a"@ko .
@@ -17198,7 +17198,7 @@ seowon:doc_16420728b rdf:type owl:NamedIndividual ,
 標之意敢 啓傳曰知道""" ;
                      seowon:reignMonarch "인조" ;
                      seowon:reignYear 20 ;
-                     seowon:reignYearLabel "인조 20년 (1642년)" ;
+                     seowon:reignYearLabel "인조20년 (1642년)" ;
                      seowon:sexagenaryYear "壬午" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0010_010_0010" ;
                      rdfs:label "문건16420728b"@ko .
@@ -17217,7 +17217,7 @@ seowon:doc_16420728c rdf:type owl:NamedIndividual ,
 依回 啓施行爲良如敎初回啓中改付標 啓下""" ;
                      seowon:reignMonarch "인조" ;
                      seowon:reignYear 20 ;
-                     seowon:reignYearLabel "인조 20년 (1642년)" ;
+                     seowon:reignYearLabel "인조20년 (1642년)" ;
                      seowon:sexagenaryYear "壬午" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0010_010_0010" ;
                      rdfs:label "문건16420728c"@ko .
@@ -17265,7 +17265,7 @@ seowon:doc_16430504a rdf:type owl:NamedIndividual ,
 如敎""" ;
                      seowon:reignMonarch "인조" ;
                      seowon:reignYear 21 ;
-                     seowon:reignYearLabel "인조 21년 (1643년)" ;
+                     seowon:reignYearLabel "인조21년 (1643년)" ;
                      seowon:sexagenaryYear "癸未" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0010_020_0010" ;
                      rdfs:label "문건16430504a"@ko .
@@ -17291,7 +17291,7 @@ seowon:doc_16430504b rdf:type owl:NamedIndividual ,
 道""" ;
                      seowon:reignMonarch "인조" ;
                      seowon:reignYear 21 ;
-                     seowon:reignYearLabel "인조 21년 (1643년)" ;
+                     seowon:reignYearLabel "인조21년 (1643년)" ;
                      seowon:sexagenaryYear "癸未" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0010_020_0010" ;
                      rdfs:label "문건16430504b"@ko .
@@ -17314,7 +17314,7 @@ seowon:doc_16430506 rdf:type owl:NamedIndividual ,
 依允""" ;
                     seowon:reignMonarch "인조" ;
                     seowon:reignYear 21 ;
-                    seowon:reignYearLabel "인조 21년 (1643년)" ;
+                    seowon:reignYearLabel "인조21년 (1643년)" ;
                     seowon:sexagenaryYear "癸未" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0010_020_0020" ;
                     rdfs:label "문건16430506"@ko .
@@ -17398,7 +17398,7 @@ seowon:doc_16430529a rdf:type owl:NamedIndividual ,
 旨處置何如""" ;
                      seowon:reignMonarch "인조" ;
                      seowon:reignYear 21 ;
-                     seowon:reignYearLabel "인조 21년 (1643년)" ;
+                     seowon:reignYearLabel "인조21년 (1643년)" ;
                      seowon:sexagenaryYear "癸未" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0010_020_0030" ;
                      rdfs:label "문건16430529a"@ko .
@@ -17415,7 +17415,7 @@ seowon:doc_16430529b rdf:type owl:NamedIndividual ,
 宋象賢祠宇良中配享事知委何如 啓依允""" ;
                      seowon:reignMonarch "인조" ;
                      seowon:reignYear 21 ;
-                     seowon:reignYearLabel "인조 21년 (1643년)" ;
+                     seowon:reignYearLabel "인조21년 (1643년)" ;
                      seowon:sexagenaryYear "癸未" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0010_020_0030" ;
                      rdfs:label "문건16430529b"@ko .
@@ -17443,7 +17443,7 @@ seowon:doc_16440809 rdf:type owl:NamedIndividual ,
 汰等事似涉過奬更爲酌處爲良如敎""" ;
                     seowon:reignMonarch "인조" ;
                     seowon:reignYear 22 ;
-                    seowon:reignYearLabel "인조 22년 (1644년)" ;
+                    seowon:reignYearLabel "인조22년 (1644년)" ;
                     seowon:sexagenaryYear "甲申" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0010_030_0010" ;
                     rdfs:label "문건16440809"@ko .
@@ -17463,7 +17463,7 @@ seowon:doc_16440828a rdf:type owl:NamedIndividual ,
 數爲良如敎""" ;
                      seowon:reignMonarch "인조" ;
                      seowon:reignYear 22 ;
-                     seowon:reignYearLabel "인조 22년 (1644년)" ;
+                     seowon:reignYearLabel "인조22년 (1644년)" ;
                      seowon:sexagenaryYear "甲申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0010_030_0020" ;
                      rdfs:label "문건16440828a"@ko .
@@ -17481,7 +17481,7 @@ seowon:doc_16440828b rdf:type owl:NamedIndividual ,
 啓毋過六七人似當更爲酌定爲良如敎""" ;
                      seowon:reignMonarch "인조" ;
                      seowon:reignYear 22 ;
-                     seowon:reignYearLabel "인조 22년 (1644년)" ;
+                     seowon:reignYearLabel "인조22년 (1644년)" ;
                      seowon:sexagenaryYear "甲申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0010_030_0020" ;
                      rdfs:label "문건16440828b"@ko .
@@ -17504,7 +17504,7 @@ seowon:doc_16440828c rdf:type owl:NamedIndividual ,
 敎""" ;
                      seowon:reignMonarch "인조" ;
                      seowon:reignYear 22 ;
-                     seowon:reignYearLabel "인조 22년 (1644년)" ;
+                     seowon:reignYearLabel "인조22년 (1644년)" ;
                      seowon:sexagenaryYear "甲申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0010_030_0020" ;
                      rdfs:label "문건16440828c"@ko .
@@ -17524,7 +17524,7 @@ seowon:doc_16440828d rdf:type owl:NamedIndividual ,
 啓施行之意他道監司處一體知委何如 啓依允""" ;
                      seowon:reignMonarch "인조" ;
                      seowon:reignYear 22 ;
-                     seowon:reignYearLabel "인조 22년 (1644년)" ;
+                     seowon:reignYearLabel "인조22년 (1644년)" ;
                      seowon:sexagenaryYear "甲申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0010_030_0020" ;
                      rdfs:label "문건16440828d"@ko .
@@ -17545,7 +17545,7 @@ seowon:doc_16450119 rdf:type owl:NamedIndividual ,
 依律定罪事本道監司處行移何如""" ;
                     seowon:reignMonarch "인조" ;
                     seowon:reignYear 23 ;
-                    seowon:reignYearLabel "인조 23년 (1645년)" ;
+                    seowon:reignYearLabel "인조23년 (1645년)" ;
                     seowon:sexagenaryYear "乙酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0010_040_0010" ;
                     rdfs:label "문건16450119"@ko .
@@ -17577,7 +17577,7 @@ seowon:doc_16460830 rdf:type owl:NamedIndividual ,
 移本道""" ;
                     seowon:reignMonarch "인조" ;
                     seowon:reignYear 24 ;
-                    seowon:reignYearLabel "인조 24년 (1646년)" ;
+                    seowon:reignYearLabel "인조24년 (1646년)" ;
                     seowon:sexagenaryYear "丙戌" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0010_050_0010" ;
                     rdfs:label "문건16460830"@ko .
@@ -17606,7 +17606,7 @@ seowon:doc_16490413 rdf:type owl:NamedIndividual ,
 裁何如 啓事體重大徐議處之爲良如敎""" ;
                     seowon:reignMonarch "인조" ;
                     seowon:reignYear 27 ;
-                    seowon:reignYearLabel "인조 27년 (1649년)" ;
+                    seowon:reignYearLabel "인조27년 (1649년)" ;
                     seowon:sexagenaryYear "己丑" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0010_060_0010" ;
                     rdfs:label "문건16490413"@ko .
@@ -17622,7 +17622,7 @@ seowon:doc_16500529 rdf:type owl:NamedIndividual ,
 彦說 啓下""" ;
                     seowon:reignMonarch "효종" ;
                     seowon:reignYear 1 ;
-                    seowon:reignYearLabel "효종 1년 (1650년)" ;
+                    seowon:reignYearLabel "효종1년 (1650년)" ;
                     seowon:sexagenaryYear "庚寅" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_010_0010" ;
                     rdfs:label "문건16500529"@ko .
@@ -17642,7 +17642,7 @@ seowon:doc_16500530 rdf:type owl:NamedIndividual ,
 道之意何如 傳曰依啓""" ;
                     seowon:reignMonarch "효종" ;
                     seowon:reignYear 1 ;
-                    seowon:reignYearLabel "효종 1년 (1650년)" ;
+                    seowon:reignYearLabel "효종1년 (1650년)" ;
                     seowon:sexagenaryYear "庚寅" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_010_0020" ;
                     rdfs:label "문건16500530"@ko .
@@ -17683,7 +17683,7 @@ seowon:doc_16500601 rdf:type owl:NamedIndividual ,
 傳曰知道""" ;
                     seowon:reignMonarch "효종" ;
                     seowon:reignYear 1 ;
-                    seowon:reignYearLabel "효종 1년 (1650년)" ;
+                    seowon:reignYearLabel "효종1년 (1650년)" ;
                     seowon:sexagenaryYear "庚寅" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_010_0030" ;
                     rdfs:label "문건16500601"@ko .
@@ -17700,7 +17700,7 @@ seowon:doc_16500705 rdf:type owl:NamedIndividual ,
 所 啓施行爲良如敎""" ;
                     seowon:reignMonarch "효종" ;
                     seowon:reignYear 1 ;
-                    seowon:reignYearLabel "효종 1년 (1650년)" ;
+                    seowon:reignYearLabel "효종1년 (1650년)" ;
                     seowon:sexagenaryYear "庚寅" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_010_0040" ;
                     rdfs:label "문건16500705"@ko .
@@ -17718,7 +17718,7 @@ seowon:doc_16520605 rdf:type owl:NamedIndividual ,
 書出使未還姑待上來後相議 稟處何如 啓依允""" ;
                     seowon:reignMonarch "효종" ;
                     seowon:reignYear 3 ;
-                    seowon:reignYearLabel "효종 3년 (1652년)" ;
+                    seowon:reignYearLabel "효종3년 (1652년)" ;
                     seowon:sexagenaryYear "壬辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_020_0010" ;
                     rdfs:label "문건16520605"@ko .
@@ -17740,7 +17740,7 @@ seowon:doc_16520614a rdf:type owl:NamedIndividual ,
 回啓施行爲良如敎""" ;
                      seowon:reignMonarch "효종" ;
                      seowon:reignYear 3 ;
-                     seowon:reignYearLabel "효종 3년 (1652년)" ;
+                     seowon:reignYearLabel "효종3년 (1652년)" ;
                      seowon:sexagenaryYear "壬辰" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_020_0020" ;
                      rdfs:label "문건16520614a"@ko .
@@ -17757,7 +17757,7 @@ seowon:doc_16520614b rdf:type owl:NamedIndividual ,
 行移知委何如 啓依允""" ;
                      seowon:reignMonarch "효종" ;
                      seowon:reignYear 3 ;
-                     seowon:reignYearLabel "효종 3년 (1652년)" ;
+                     seowon:reignYearLabel "효종3년 (1652년)" ;
                      seowon:sexagenaryYear "壬辰" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_020_0020" ;
                      rdfs:label "문건16520614b"@ko .
@@ -17784,7 +17784,7 @@ seowon:doc_16520920a rdf:type owl:NamedIndividual ,
 允""" ;
                      seowon:reignMonarch "효종" ;
                      seowon:reignYear 3 ;
-                     seowon:reignYearLabel "효종 3년 (1652년)" ;
+                     seowon:reignYearLabel "효종3년 (1652년)" ;
                      seowon:sexagenaryYear "壬辰" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_020_0030" ;
                      rdfs:label "문건16520920a"@ko .
@@ -17804,7 +17804,7 @@ seowon:doc_16520920b rdf:type owl:NamedIndividual ,
 例置之歎實涉弊風姑徐爲良如敎""" ;
                      seowon:reignMonarch "효종" ;
                      seowon:reignYear 3 ;
-                     seowon:reignYearLabel "효종 3년 (1652년)" ;
+                     seowon:reignYearLabel "효종3년 (1652년)" ;
                      seowon:sexagenaryYear "壬辰" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_020_0030" ;
                      rdfs:label "문건16520920b"@ko .
@@ -17821,7 +17821,7 @@ seowon:doc_16530605 rdf:type owl:NamedIndividual ,
 敢 啓 傳曰知道""" ;
                     seowon:reignMonarch "효종" ;
                     seowon:reignYear 4 ;
-                    seowon:reignYearLabel "효종 4년 (1653년)" ;
+                    seowon:reignYearLabel "효종4년 (1653년)" ;
                     seowon:sexagenaryYear "癸巳" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_030_0010" ;
                     rdfs:label "문건16530605"@ko .
@@ -17845,7 +17845,7 @@ seowon:doc_16530614 rdf:type owl:NamedIndividual ,
 事纔有別 敎疏內辭緣勿施何如 啓依允""" ;
                     seowon:reignMonarch "효종" ;
                     seowon:reignYear 4 ;
-                    seowon:reignYearLabel "효종 4년 (1653년)" ;
+                    seowon:reignYearLabel "효종4년 (1653년)" ;
                     seowon:sexagenaryYear "癸巳" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_030_0020" ;
                     rdfs:label "문건16530614"@ko .
@@ -17946,7 +17946,7 @@ seowon:doc_16530716a rdf:type owl:NamedIndividual ,
 良如敎""" ;
                      seowon:reignMonarch "효종" ;
                      seowon:reignYear 4 ;
-                     seowon:reignYearLabel "효종 4년 (1653년)" ;
+                     seowon:reignYearLabel "효종4년 (1653년)" ;
                      seowon:sexagenaryYear "癸巳" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_030_0030" ;
                      rdfs:label "문건16530716a"@ko .
@@ -17964,7 +17964,7 @@ seowon:doc_16530716b rdf:type owl:NamedIndividual ,
 依例擧行何如 啓依允""" ;
                      seowon:reignMonarch "효종" ;
                      seowon:reignYear 4 ;
-                     seowon:reignYearLabel "효종 4년 (1653년)" ;
+                     seowon:reignYearLabel "효종4년 (1653년)" ;
                      seowon:sexagenaryYear "癸巳" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_030_0030" ;
                      rdfs:label "문건16530716b"@ko .
@@ -17986,7 +17986,7 @@ seowon:doc_16550419 rdf:type owl:NamedIndividual ,
 國中則所到處皆可書院乎似涉紛紜今始置之爲良如敎""" ;
                     seowon:reignMonarch "효종" ;
                     seowon:reignYear 6 ;
-                    seowon:reignYearLabel "효종 6년 (1655년(효종6, 乙未))" ;
+                    seowon:reignYearLabel "효종6년 (1655년)" ;
                     seowon:sexagenaryYear "乙未" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_040_0010" ;
                     rdfs:label "문건16550419"@ko .
@@ -18038,7 +18038,7 @@ seowon:doc_16561118a rdf:type owl:NamedIndividual ,
 同副承旨金次知 啓依允""" ;
                      seowon:reignMonarch "효종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "효종 7년 (1656년(효종7, 丙申))" ;
+                     seowon:reignYearLabel "효종7년 (1656년)" ;
                      seowon:sexagenaryYear "丙申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_050_0010" ;
                      rdfs:label "문건16561118a"@ko .
@@ -18057,7 +18057,7 @@ seowon:doc_16561118b rdf:type owl:NamedIndividual ,
 八日同副承旨臣李次知 啓依允""" ;
                      seowon:reignMonarch "효종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "효종 7년 (1656년(효종7, 丙申))" ;
+                     seowon:reignYearLabel "효종7년 (1656년)" ;
                      seowon:sexagenaryYear "丙申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_050_0010" ;
                      rdfs:label "문건16561118b"@ko .
@@ -18081,7 +18081,7 @@ seowon:doc_16561118c rdf:type owl:NamedIndividual ,
 宜當爲良如敎""" ;
                      seowon:reignMonarch "효종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "효종 7년 (1656년(효종7, 丙申))" ;
+                     seowon:reignYearLabel "효종7년 (1656년)" ;
                      seowon:sexagenaryYear "丙申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_050_0010" ;
                      rdfs:label "문건16561118c"@ko .
@@ -18106,7 +18106,7 @@ seowon:doc_16570103 rdf:type owl:NamedIndividual ,
 可矣""" ;
                     seowon:reignMonarch "효종" ;
                     seowon:reignYear 8 ;
-                    seowon:reignYearLabel "효종 8년 (1657년)" ;
+                    seowon:reignYearLabel "효종8년 (1657년)" ;
                     seowon:sexagenaryYear "丁酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_060_0010" ;
                     rdfs:label "문건16570103"@ko .
@@ -18135,7 +18135,7 @@ seowon:doc_16570216 rdf:type owl:NamedIndividual ,
 依議施行""" ;
                     seowon:reignMonarch "효종" ;
                     seowon:reignYear 8 ;
-                    seowon:reignYearLabel "효종 8년 (1657년)" ;
+                    seowon:reignYearLabel "효종8년 (1657년)" ;
                     seowon:sexagenaryYear "丁酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_060_0020" ;
                     rdfs:label "문건16570216"@ko .
@@ -18165,7 +18165,7 @@ seowon:doc_16580317 rdf:type owl:NamedIndividual ,
 狀 啓施行之意回移何如 啓依允""" ;
                     seowon:reignMonarch "효종" ;
                     seowon:reignYear 9 ;
-                    seowon:reignYearLabel "효종 9년 (1658년)" ;
+                    seowon:reignYearLabel "효종9년 (1658년)" ;
                     seowon:sexagenaryYear "戊戌" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_070_0010" ;
                     rdfs:label "문건16580317"@ko .
@@ -18187,7 +18187,7 @@ seowon:doc_16581027a rdf:type owl:NamedIndividual ,
 良如敎""" ;
                      seowon:reignMonarch "효종" ;
                      seowon:reignYear 9 ;
-                     seowon:reignYearLabel "효종 9년 (1658년)" ;
+                     seowon:reignYearLabel "효종9년 (1658년)" ;
                      seowon:sexagenaryYear "戊戌" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_070_0020" ;
                      rdfs:label "문건16581027a"@ko .
@@ -18213,7 +18213,7 @@ seowon:doc_16581027b rdf:type owl:NamedIndividual ,
 製述何如 啓依允""" ;
                      seowon:reignMonarch "효종" ;
                      seowon:reignYear 9 ;
-                     seowon:reignYearLabel "효종 9년 (1658년)" ;
+                     seowon:reignYearLabel "효종9년 (1658년)" ;
                      seowon:sexagenaryYear "戊戌" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_070_0020" ;
                      rdfs:label "문건16581027b"@ko .
@@ -18236,7 +18236,7 @@ seowon:doc_16581103 rdf:type owl:NamedIndividual ,
 文館製述何如 啓依允""" ;
                     seowon:reignMonarch "효종" ;
                     seowon:reignYear 9 ;
-                    seowon:reignYearLabel "효종 9년 (1658년)" ;
+                    seowon:reignYearLabel "효종9년 (1658년)" ;
                     seowon:sexagenaryYear "戊戌" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_070_0030" ;
                     rdfs:label "문건16581103"@ko .
@@ -18257,7 +18257,7 @@ seowon:doc_16581211 rdf:type owl:NamedIndividual ,
 文館製述何如 啓依允""" ;
                     seowon:reignMonarch "효종" ;
                     seowon:reignYear 9 ;
-                    seowon:reignYearLabel "효종 9년 (1658년)" ;
+                    seowon:reignYearLabel "효종9년 (1658년)" ;
                     seowon:sexagenaryYear "戊戌" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0020_070_0040" ;
                     rdfs:label "문건16581211"@ko .
@@ -18279,7 +18279,7 @@ seowon:doc_16600219a rdf:type owl:NamedIndividual ,
 特爲依願施行爲良如敎""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 1 ;
-                     seowon:reignYearLabel "현종 1년 (1660년)" ;
+                     seowon:reignYearLabel "현종1년 (1660년)" ;
                      seowon:sexagenaryYear "庚子" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_010_0010" ;
                      rdfs:label "문건16600219a"@ko .
@@ -18301,7 +18301,7 @@ seowon:doc_16600219b rdf:type owl:NamedIndividual ,
 爲依願施行爲良如敎""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 1 ;
-                     seowon:reignYearLabel "현종 1년 (1660년)" ;
+                     seowon:reignYearLabel "현종1년 (1660년)" ;
                      seowon:sexagenaryYear "庚子" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_010_0010" ;
                      rdfs:label "문건16600219b"@ko .
@@ -18320,7 +18320,7 @@ seowon:doc_16600229 rdf:type owl:NamedIndividual ,
 依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 1 ;
-                    seowon:reignYearLabel "현종 1년 (1660년)" ;
+                    seowon:reignYearLabel "현종1년 (1660년)" ;
                     seowon:sexagenaryYear "庚子" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_010_0020" ;
                     rdfs:label "문건16600229"@ko .
@@ -18341,7 +18341,7 @@ seowon:doc_16600306 rdf:type owl:NamedIndividual ,
 竝爲回移何如 啓依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 1 ;
-                    seowon:reignYearLabel "현종 1년 (1660년)" ;
+                    seowon:reignYearLabel "현종1년 (1660년)" ;
                     seowon:sexagenaryYear "庚子" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_010_0030" ;
                     rdfs:label "문건16600306"@ko .
@@ -18357,7 +18357,7 @@ seowon:doc_16600326 rdf:type owl:NamedIndividual ,
 花谷書院奉安爲白遣仍行慰安祭事""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 1 ;
-                    seowon:reignYearLabel "현종 1년 (1660년)" ;
+                    seowon:reignYearLabel "현종1년 (1660년)" ;
                     seowon:sexagenaryYear "庚子" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_010_0040" ;
                     rdfs:label "문건16600326"@ko .
@@ -18374,7 +18374,7 @@ seowon:doc_16600808 rdf:type owl:NamedIndividual ,
 額號下送令本道都事設行事行移何如 啓依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 1 ;
-                    seowon:reignYearLabel "현종 1년 (1660년)" ;
+                    seowon:reignYearLabel "현종1년 (1660년)" ;
                     seowon:sexagenaryYear "庚子" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_010_0050" ;
                     rdfs:label "문건16600808"@ko .
@@ -18399,7 +18399,7 @@ seowon:doc_16600916 rdf:type owl:NamedIndividual ,
 上裁何如 啓依遵前旨勿施可也爲良如敎""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 1 ;
-                    seowon:reignYearLabel "현종 1년 (1660년)" ;
+                    seowon:reignYearLabel "현종1년 (1660년)" ;
                     seowon:sexagenaryYear "庚子" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_010_0060" ;
                     rdfs:label "문건16600916"@ko .
@@ -18422,7 +18422,7 @@ seowon:doc_16601010 rdf:type owl:NamedIndividual ,
 分付 香室""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 1 ;
-                    seowon:reignYearLabel "현종 1년 (1660년)" ;
+                    seowon:reignYearLabel "현종1년 (1660년)" ;
                     seowon:sexagenaryYear "庚子" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_010_0070" ;
                     rdfs:label "문건16601010"@ko .
@@ -19126,7 +19126,7 @@ seowon:doc_16660424 rdf:type owl:NamedIndividual ,
 姑置之何如 啓依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "현종7년  (1666년)" ;
+                    seowon:reignYearLabel "현종7년 (1666년)" ;
                     seowon:sexagenaryYear "丙午" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_070_0010" ;
                     rdfs:label "문건16660424"@ko .
@@ -19149,7 +19149,7 @@ seowon:doc_16660612a rdf:type owl:NamedIndividual ,
 裁何如 啓依回啓施行爲良如敎""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "현종7년  (1666년)" ;
+                     seowon:reignYearLabel "현종7년 (1666년)" ;
                      seowon:sexagenaryYear "丙午" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_070_0020" ;
                      rdfs:label "문건16660612a"@ko .
@@ -19164,7 +19164,7 @@ seowon:doc_16660612b rdf:type owl:NamedIndividual ,
 館製述何如 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "현종7년  (1666년)" ;
+                     seowon:reignYearLabel "현종7년 (1666년)" ;
                      seowon:sexagenaryYear "丙午" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_070_0020" ;
                      rdfs:label "문건16660612b"@ko .
@@ -19184,7 +19184,7 @@ seowon:doc_16660827 rdf:type owl:NamedIndividual ,
 該曹所敢擅便 上裁何如 啓依回啓施行爲良如敎""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "현종7년  (1666년)" ;
+                    seowon:reignYearLabel "현종7년 (1666년)" ;
                     seowon:sexagenaryYear "丙午" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_070_0030" ;
                     rdfs:label "문건16660827"@ko .
@@ -19199,7 +19199,7 @@ seowon:doc_16660902 rdf:type owl:NamedIndividual ,
 製述何如 啓依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "현종7년  (1666년)" ;
+                    seowon:reignYearLabel "현종7년 (1666년)" ;
                     seowon:sexagenaryYear "丙午" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_070_0040" ;
                     rdfs:label "문건16660902"@ko .
@@ -19227,7 +19227,7 @@ seowon:doc_16660911 rdf:type owl:NamedIndividual ,
 不敢擅便 上裁何如 啓依所啓施行""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "현종7년  (1666년)" ;
+                    seowon:reignYearLabel "현종7년 (1666년)" ;
                     seowon:sexagenaryYear "丙午" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_070_0050" ;
                     rdfs:label "문건16660911"@ko .
@@ -19242,7 +19242,7 @@ seowon:doc_16660920 rdf:type owl:NamedIndividual ,
 書及額號令藝文館製述何如 傳曰允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "현종7년  (1666년)" ;
+                    seowon:reignYearLabel "현종7년 (1666년)" ;
                     seowon:sexagenaryYear "丙午" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_070_0060" ;
                     rdfs:label "문건16660920"@ko .
@@ -19269,7 +19269,7 @@ seowon:doc_16661028a rdf:type owl:NamedIndividual ,
 勿爲施行之敎耶該曹何如是回啓耶""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "현종7년  (1666년)" ;
+                     seowon:reignYearLabel "현종7년 (1666년)" ;
                      seowon:sexagenaryYear "丙午" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_070_0070" ;
                      rdfs:label "문건16661028a"@ko .
@@ -19289,7 +19289,7 @@ seowon:doc_16661028b rdf:type owl:NamedIndividual ,
 以不許爲敎耶此回啓何如是耶""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "현종7년  (1666년)" ;
+                     seowon:reignYearLabel "현종7년 (1666년)" ;
                      seowon:sexagenaryYear "丙午" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_070_0070" ;
                      rdfs:label "문건16661028b"@ko .
@@ -19311,7 +19311,7 @@ seowon:doc_16661028c rdf:type owl:NamedIndividual ,
 敎原疏粘目還出給""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "현종7년  (1666년)" ;
+                     seowon:reignYearLabel "현종7년 (1666년)" ;
                      seowon:sexagenaryYear "丙午" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_070_0070" ;
                      rdfs:label "문건16661028c"@ko .
@@ -19333,7 +19333,7 @@ seowon:doc_16661028d rdf:type owl:NamedIndividual ,
 辭緣今姑勿施何如 康熙五年十一月初四日 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "현종7년  (1666년)" ;
+                     seowon:reignYearLabel "현종7년 (1666년)" ;
                      seowon:sexagenaryYear "丙午" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_070_0070" ;
                      rdfs:label "문건16661028d"@ko .
@@ -19356,7 +19356,7 @@ seowon:doc_16670408a rdf:type owl:NamedIndividual ,
 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 8 ;
-                     seowon:reignYearLabel "현종8년  (1667년)" ;
+                     seowon:reignYearLabel "현종8년 (1667년)" ;
                      seowon:sexagenaryYear "丁未" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_080_0010" ;
                      rdfs:label "문건16670408a"@ko .
@@ -19376,7 +19376,7 @@ seowon:doc_16670408b rdf:type owl:NamedIndividual ,
 必每每聽從爲敎依前 判付今姑置之何如 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 8 ;
-                     seowon:reignYearLabel "현종8년  (1667년)" ;
+                     seowon:reignYearLabel "현종8년 (1667년)" ;
                      seowon:sexagenaryYear "丁未" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_080_0010" ;
                      rdfs:label "문건16670408b"@ko .
@@ -19393,7 +19393,7 @@ seowon:doc_16670812 rdf:type owl:NamedIndividual ,
 道都事設行事行移何如 啓依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 8 ;
-                    seowon:reignYearLabel "현종8년  (1667년)" ;
+                    seowon:reignYearLabel "현종8년 (1667년)" ;
                     seowon:sexagenaryYear "丁未" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_080_0030" ;
                     rdfs:label "문건16670812"@ko .
@@ -19419,7 +19419,7 @@ seowon:doc_16670828 rdf:type owl:NamedIndividual ,
 緣勿施何如 啓依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 8 ;
-                    seowon:reignYearLabel "현종8년  (1667년)" ;
+                    seowon:reignYearLabel "현종8년 (1667년)" ;
                     seowon:sexagenaryYear "丁未" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_080_0040" ;
                     rdfs:label "문건16670828"@ko .
@@ -19443,7 +19443,7 @@ seowon:doc_1667L0404 rdf:type owl:NamedIndividual ,
 必每每聽從爲 敎依前覆 啓姑置之何如 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 8 ;
-                     seowon:reignYearLabel "현종8년  (1667년)" ;
+                     seowon:reignYearLabel "현종8년 (1667년)" ;
                      seowon:sexagenaryYear "丁未" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_080_0020" ;
                      rdfs:label "문건1667L0404"@ko .
@@ -19462,7 +19462,7 @@ seowon:doc_16680318 rdf:type owl:NamedIndividual ,
 馬下送令本道都事設行之意行移何如 啓依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 9 ;
-                    seowon:reignYearLabel "현종9년  (1668년)" ;
+                    seowon:reignYearLabel "현종9년 (1668년)" ;
                     seowon:sexagenaryYear "戊申" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_090_0010" ;
                     rdfs:label "문건16680318"@ko .
@@ -19491,7 +19491,7 @@ seowon:doc_16680424 rdf:type owl:NamedIndividual ,
 上送令香室燒火宜當以此意撥上知委何如 傳曰允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 9 ;
-                    seowon:reignYearLabel "현종9년  (1668년)" ;
+                    seowon:reignYearLabel "현종9년 (1668년)" ;
                     seowon:sexagenaryYear "戊申" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_090_0020" ;
                     rdfs:label "문건16680424"@ko .
@@ -19522,7 +19522,7 @@ seowon:doc_16680612 rdf:type owl:NamedIndividual ,
 允 原狀移送刑曹""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 9 ;
-                    seowon:reignYearLabel "현종9년  (1668년)" ;
+                    seowon:reignYearLabel "현종9년 (1668년)" ;
                     seowon:sexagenaryYear "戊申" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_090_0030" ;
                     rdfs:label "문건16680612"@ko .
@@ -19555,7 +19555,7 @@ seowon:doc_16680903 rdf:type owl:NamedIndividual ,
 望月井落點寒溪錦峯 啓""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 9 ;
-                    seowon:reignYearLabel "현종9년  (1668년)" ;
+                    seowon:reignYearLabel "현종9년 (1668년)" ;
                     seowon:sexagenaryYear "戊申" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_090_0040" ;
                     rdfs:label "문건16680903"@ko .
@@ -19582,7 +19582,7 @@ seowon:doc_16681107a rdf:type owl:NamedIndividual ,
 置之何如 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 9 ;
-                     seowon:reignYearLabel "현종9년  (1668년)" ;
+                     seowon:reignYearLabel "현종9년 (1668년)" ;
                      seowon:sexagenaryYear "戊申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_090_0050" ;
                      rdfs:label "문건16681107a"@ko .
@@ -19614,7 +19614,7 @@ seowon:doc_16681107b rdf:type owl:NamedIndividual ,
 曹不敢輕議疏內辭緣置之何如 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 9 ;
-                     seowon:reignYearLabel "현종9년  (1668년)" ;
+                     seowon:reignYearLabel "현종9년 (1668년)" ;
                      seowon:sexagenaryYear "戊申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_090_0050" ;
                      rdfs:label "문건16681107b"@ko .
@@ -19643,7 +19643,7 @@ seowon:doc_16681107c rdf:type owl:NamedIndividual ,
 初六日左副承旨臣吳斗寅次知 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 9 ;
-                     seowon:reignYearLabel "현종9년  (1668년)" ;
+                     seowon:reignYearLabel "현종9년 (1668년)" ;
                      seowon:sexagenaryYear "戊申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_090_0050" ;
                      rdfs:label "문건16681107c"@ko .
@@ -19671,7 +19671,7 @@ seowon:doc_16681107d rdf:type owl:NamedIndividual ,
 疏辭施行""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 9 ;
-                     seowon:reignYearLabel "현종9년  (1668년)" ;
+                     seowon:reignYearLabel "현종9년 (1668년)" ;
                      seowon:sexagenaryYear "戊申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_090_0050" ;
                      rdfs:label "문건16681107d"@ko .
@@ -19687,7 +19687,7 @@ seowon:doc_16681107e rdf:type owl:NamedIndividual ,
 依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 9 ;
-                     seowon:reignYearLabel "현종9년  (1668년)" ;
+                     seowon:reignYearLabel "현종9년 (1668년)" ;
                      seowon:sexagenaryYear "戊申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_090_0050" ;
                      rdfs:label "문건16681107e"@ko .
@@ -19717,7 +19717,7 @@ seowon:doc_16681127 rdf:type owl:NamedIndividual ,
 如 啓依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 9 ;
-                    seowon:reignYearLabel "현종9년  (1668년)" ;
+                    seowon:reignYearLabel "현종9년 (1668년)" ;
                     seowon:sexagenaryYear "戊申" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_090_0060" ;
                     rdfs:label "문건16681127"@ko .
@@ -19746,7 +19746,7 @@ seowon:doc_16681211 rdf:type owl:NamedIndividual ,
 如 傳曰允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 9 ;
-                    seowon:reignYearLabel "현종9년  (1668년)" ;
+                    seowon:reignYearLabel "현종9년 (1668년)" ;
                     seowon:sexagenaryYear "戊申" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_090_0070" ;
                     rdfs:label "문건16681211"@ko .
@@ -19768,7 +19768,7 @@ seowon:doc_16690109 rdf:type owl:NamedIndividual ,
 八年正月初九日左副承旨臣鄭繼胄次知 啓依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 10 ;
-                    seowon:reignYearLabel "현종10년  (1669년)" ;
+                    seowon:reignYearLabel "현종10년 (1669년)" ;
                     seowon:sexagenaryYear "己酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0010" ;
                     rdfs:label "문건16690109"@ko .
@@ -19794,7 +19794,7 @@ seowon:doc_16690206 rdf:type owl:NamedIndividual ,
 啓依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 10 ;
-                    seowon:reignYearLabel "현종10년  (1669년)" ;
+                    seowon:reignYearLabel "현종10년 (1669년)" ;
                     seowon:sexagenaryYear "己酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0020" ;
                     rdfs:label "문건16690206"@ko .
@@ -19824,7 +19824,7 @@ seowon:doc_16690223a rdf:type owl:NamedIndividual ,
 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 10 ;
-                     seowon:reignYearLabel "현종10년  (1669년)" ;
+                     seowon:reignYearLabel "현종10년 (1669년)" ;
                      seowon:sexagenaryYear "己酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0030" ;
                      rdfs:label "문건16690223a"@ko .
@@ -19855,7 +19855,7 @@ seowon:doc_16690223b rdf:type owl:NamedIndividual ,
 爲良如敎""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 10 ;
-                     seowon:reignYearLabel "현종10년  (1669년)" ;
+                     seowon:reignYearLabel "현종10년 (1669년)" ;
                      seowon:sexagenaryYear "己酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0030" ;
                      rdfs:label "문건16690223b"@ko .
@@ -19878,7 +19878,7 @@ seowon:doc_16690307a rdf:type owl:NamedIndividual ,
 初八日左副承旨臣姜鎬次知 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 10 ;
-                     seowon:reignYearLabel "현종10년  (1669년)" ;
+                     seowon:reignYearLabel "현종10년 (1669년)" ;
                      seowon:sexagenaryYear "己酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0040" ;
                      rdfs:label "문건16690307a"@ko .
@@ -19894,7 +19894,7 @@ seowon:doc_16690307b rdf:type owl:NamedIndividual ,
 知 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 10 ;
-                     seowon:reignYearLabel "현종10년  (1669년)" ;
+                     seowon:reignYearLabel "현종10년 (1669년)" ;
                      seowon:sexagenaryYear "己酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0040" ;
                      rdfs:label "문건16690307b"@ko .
@@ -19919,7 +19919,7 @@ seowon:doc_16690314a rdf:type owl:NamedIndividual ,
 依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 10 ;
-                     seowon:reignYearLabel "현종10년  (1669년)" ;
+                     seowon:reignYearLabel "현종10년 (1669년)" ;
                      seowon:sexagenaryYear "己酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0050" ;
                      rdfs:label "문건16690314a"@ko .
@@ -19948,7 +19948,7 @@ seowon:doc_16690314b rdf:type owl:NamedIndividual ,
 撰定何如 傳曰允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 10 ;
-                     seowon:reignYearLabel "현종10년  (1669년)" ;
+                     seowon:reignYearLabel "현종10년 (1669년)" ;
                      seowon:sexagenaryYear "己酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0050" ;
                      rdfs:label "문건16690314b"@ko .
@@ -19973,7 +19973,7 @@ seowon:doc_16690411a rdf:type owl:NamedIndividual ,
 次知 啓俟願施行爲良如敎""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 10 ;
-                     seowon:reignYearLabel "현종10년  (1669년)" ;
+                     seowon:reignYearLabel "현종10년 (1669년)" ;
                      seowon:sexagenaryYear "己酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0060" ;
                      rdfs:label "문건16690411a"@ko .
@@ -19995,7 +19995,7 @@ seowon:doc_16690411b rdf:type owl:NamedIndividual ,
 內五賢書院非但此一邑是白置今姑置之何如 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 10 ;
-                     seowon:reignYearLabel "현종10년  (1669년)" ;
+                     seowon:reignYearLabel "현종10년 (1669년)" ;
                      seowon:sexagenaryYear "己酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0060" ;
                      rdfs:label "문건16690411b"@ko .
@@ -20010,7 +20010,7 @@ seowon:doc_16690412 rdf:type owl:NamedIndividual ,
 文館撰定何如 啓依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 10 ;
-                    seowon:reignYearLabel "현종10년  (1669년)" ;
+                    seowon:reignYearLabel "현종10년 (1669년)" ;
                     seowon:sexagenaryYear "己酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0070" ;
                     rdfs:label "문건16690412"@ko .
@@ -20027,7 +20027,7 @@ seowon:doc_16690513 rdf:type owl:NamedIndividual ,
 爲良如敎""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 10 ;
-                    seowon:reignYearLabel "현종10년  (1669년)" ;
+                    seowon:reignYearLabel "현종10년 (1669년)" ;
                     seowon:sexagenaryYear "己酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0080" ;
                     rdfs:label "문건16690513"@ko .
@@ -20056,7 +20056,7 @@ seowon:doc_16690918 rdf:type owl:NamedIndividual ,
 施行監封文書則謄書於丙戌年也察考丙戌年八月三十日""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 10 ;
-                    seowon:reignYearLabel "현종10년  (1669년)" ;
+                    seowon:reignYearLabel "현종10년 (1669년)" ;
                     seowon:sexagenaryYear "己酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0090" ;
                     rdfs:label "문건16690918"@ko .
@@ -20074,7 +20074,7 @@ seowon:doc_16691012 rdf:type owl:NamedIndividual ,
 曹題給何如 啓依所啓施行爲良如敎""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 10 ;
-                    seowon:reignYearLabel "현종10년  (1669년)" ;
+                    seowon:reignYearLabel "현종10년 (1669년)" ;
                     seowon:sexagenaryYear "己酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0100" ;
                     rdfs:label "문건16691012"@ko .
@@ -20107,7 +20107,7 @@ seowon:doc_16691022 rdf:type owl:NamedIndividual ,
 康熙八年十月二十二日同副承旨臣李之翼次知 啓依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 10 ;
-                    seowon:reignYearLabel "현종10년  (1669년)" ;
+                    seowon:reignYearLabel "현종10년 (1669년)" ;
                     seowon:sexagenaryYear "己酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0110" ;
                     rdfs:label "문건16691022"@ko .
@@ -20124,7 +20124,7 @@ seowon:doc_16691105 rdf:type owl:NamedIndividual ,
 行爲良如敎""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 10 ;
-                    seowon:reignYearLabel "현종10년  (1669년)" ;
+                    seowon:reignYearLabel "현종10년 (1669년)" ;
                     seowon:sexagenaryYear "己酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0120" ;
                     rdfs:label "문건16691105"@ko .
@@ -20151,7 +20151,7 @@ seowon:doc_16691114 rdf:type owl:NamedIndividual ,
 依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 10 ;
-                    seowon:reignYearLabel "현종10년  (1669년)" ;
+                    seowon:reignYearLabel "현종10년 (1669년)" ;
                     seowon:sexagenaryYear "己酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_100_0130" ;
                     rdfs:label "문건16691114"@ko .
@@ -20175,7 +20175,7 @@ seowon:doc_16700110a rdf:type owl:NamedIndividual ,
 如敎""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 11 ;
-                     seowon:reignYearLabel "현종11년  (1670년)" ;
+                     seowon:reignYearLabel "현종11년 (1670년)" ;
                      seowon:sexagenaryYear "庚戌" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_110_0010" ;
                      rdfs:label "문건16700110a"@ko .
@@ -20190,7 +20190,7 @@ seowon:doc_16700110b rdf:type owl:NamedIndividual ,
 啓依允忠烈祠 啓下""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 11 ;
-                     seowon:reignYearLabel "현종11년  (1670년)" ;
+                     seowon:reignYearLabel "현종11년 (1670년)" ;
                      seowon:sexagenaryYear "庚戌" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_110_0010" ;
                      rdfs:label "문건16700110b"@ko .
@@ -20213,7 +20213,7 @@ seowon:doc_16700418 rdf:type owl:NamedIndividual ,
 右承旨臣孟胄瑞次知啓依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 11 ;
-                    seowon:reignYearLabel "현종11년  (1670년)" ;
+                    seowon:reignYearLabel "현종11년 (1670년)" ;
                     seowon:sexagenaryYear "庚戌" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_110_0030" ;
                     rdfs:label "문건16700418"@ko .
@@ -20238,7 +20238,7 @@ seowon:doc_16700715a rdf:type owl:NamedIndividual ,
 七月十五日同副承旨臣安縝次知 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 11 ;
-                     seowon:reignYearLabel "현종11년  (1670년)" ;
+                     seowon:reignYearLabel "현종11년 (1670년)" ;
                      seowon:sexagenaryYear "庚戌" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_110_0040" ;
                      rdfs:label "문건16700715a"@ko .
@@ -20266,7 +20266,7 @@ seowon:doc_16700715b rdf:type owl:NamedIndividual ,
 年七月十五日同副承旨臣安縝次知 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 11 ;
-                     seowon:reignYearLabel "현종11년  (1670년)" ;
+                     seowon:reignYearLabel "현종11년 (1670년)" ;
                      seowon:sexagenaryYear "庚戌" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_110_0040" ;
                      rdfs:label "문건16700715b"@ko .
@@ -20296,7 +20296,7 @@ seowon:doc_16701022 rdf:type owl:NamedIndividual ,
 擅許是白置疏內辭緣置之何如 啓依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 11 ;
-                    seowon:reignYearLabel "현종11년  (1670년)" ;
+                    seowon:reignYearLabel "현종11년 (1670년)" ;
                     seowon:sexagenaryYear "庚戌" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_110_0050" ;
                     rdfs:label "문건16701022"@ko .
@@ -20313,7 +20313,7 @@ seowon:doc_16701227a rdf:type owl:NamedIndividual ,
 如此此公事還出給之意敢 啓傳曰知道""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 11 ;
-                     seowon:reignYearLabel "현종11년  (1670년)" ;
+                     seowon:reignYearLabel "현종11년 (1670년)" ;
                      seowon:sexagenaryYear "庚戌" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_110_0060" ;
                      rdfs:label "문건16701227a"@ko .
@@ -20330,7 +20330,7 @@ seowon:doc_16701227b rdf:type owl:NamedIndividual ,
 傳曰知道""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 11 ;
-                     seowon:reignYearLabel "현종11년  (1670년)" ;
+                     seowon:reignYearLabel "현종11년 (1670년)" ;
                      seowon:sexagenaryYear "庚戌" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_110_0060" ;
                      rdfs:label "문건16701227b"@ko .
@@ -20358,7 +20358,7 @@ seowon:doc_16701227c rdf:type owl:NamedIndividual ,
 副承旨臣崔逸次知 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 11 ;
-                     seowon:reignYearLabel "현종11년  (1670년)" ;
+                     seowon:reignYearLabel "현종11년 (1670년)" ;
                      seowon:sexagenaryYear "庚戌" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_110_0060" ;
                      rdfs:label "문건16701227c"@ko .
@@ -20389,7 +20389,7 @@ seowon:doc_16701229a rdf:type owl:NamedIndividual ,
 行爲良如敎""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 11 ;
-                     seowon:reignYearLabel "현종11년  (1670년)" ;
+                     seowon:reignYearLabel "현종11년 (1670년)" ;
                      seowon:sexagenaryYear "庚戌" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_110_0070" ;
                      rdfs:label "문건16701229a"@ko .
@@ -20404,7 +20404,7 @@ seowon:doc_16701229b rdf:type owl:NamedIndividual ,
 文館撰定何如 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 11 ;
-                     seowon:reignYearLabel "현종11년  (1670년)" ;
+                     seowon:reignYearLabel "현종11년 (1670년)" ;
                      seowon:sexagenaryYear "庚戌" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_110_0070" ;
                      rdfs:label "문건16701229b"@ko .
@@ -20420,7 +20420,7 @@ seowon:doc_1670L0216 rdf:type owl:NamedIndividual ,
 所騎馬依例令兵曹題給何如 啓依所啓施行爲良如敎""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 11 ;
-                     seowon:reignYearLabel "현종11년  (1670년)" ;
+                     seowon:reignYearLabel "현종11년 (1670년)" ;
                      seowon:sexagenaryYear "庚戌" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_110_0020" ;
                      rdfs:label "문건1670L0216"@ko .
@@ -20452,7 +20452,7 @@ seowon:doc_16710929 rdf:type owl:NamedIndividual ,
 擧行宜當以此意知委施行全羅監司了""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 12 ;
-                    seowon:reignYearLabel "현종12년  (1671년)" ;
+                    seowon:reignYearLabel "현종12년 (1671년)" ;
                     seowon:sexagenaryYear "辛亥" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_120_0010" ;
                     rdfs:label "문건16710929"@ko .
@@ -20470,7 +20470,7 @@ seowon:doc_16711110 rdf:type owl:NamedIndividual ,
 令兵曹題給何如 啓依所啓施行""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 12 ;
-                    seowon:reignYearLabel "현종12년  (1671년)" ;
+                    seowon:reignYearLabel "현종12년 (1671년)" ;
                     seowon:sexagenaryYear "辛亥" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_120_0020" ;
                     rdfs:label "문건16711110"@ko .
@@ -20497,7 +20497,7 @@ seowon:doc_16711120a rdf:type owl:NamedIndividual ,
 爲良如敎""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 12 ;
-                     seowon:reignYearLabel "현종12년  (1671년)" ;
+                     seowon:reignYearLabel "현종12년 (1671년)" ;
                      seowon:sexagenaryYear "辛亥" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_120_0030" ;
                      rdfs:label "문건16711120a"@ko .
@@ -20512,7 +20512,7 @@ seowon:doc_16711120b rdf:type owl:NamedIndividual ,
 文館撰定何如 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 12 ;
-                     seowon:reignYearLabel "현종12년  (1671년)" ;
+                     seowon:reignYearLabel "현종12년 (1671년)" ;
                      seowon:sexagenaryYear "辛亥" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_120_0030" ;
                      rdfs:label "문건16711120b"@ko .
@@ -20541,7 +20541,7 @@ seowon:doc_16720629a rdf:type owl:NamedIndividual ,
 之翼次知 啓特爲賜額可也爲良如敎""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 13 ;
-                     seowon:reignYearLabel "현종13년  (1672년)" ;
+                     seowon:reignYearLabel "현종13년 (1672년)" ;
                      seowon:sexagenaryYear "壬子" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_130_0010" ;
                      rdfs:label "문건16720629a"@ko .
@@ -20567,7 +20567,7 @@ seowon:doc_16720629b rdf:type owl:NamedIndividual ,
 良如敎""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 13 ;
-                     seowon:reignYearLabel "현종13년  (1672년)" ;
+                     seowon:reignYearLabel "현종13년 (1672년)" ;
                      seowon:sexagenaryYear "壬子" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_130_0010" ;
                      rdfs:label "문건16720629b"@ko .
@@ -20582,7 +20582,7 @@ seowon:doc_16720629c rdf:type owl:NamedIndividual ,
 例令藝文館撰定何如 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 13 ;
-                     seowon:reignYearLabel "현종13년  (1672년)" ;
+                     seowon:reignYearLabel "현종13년 (1672년)" ;
                      seowon:sexagenaryYear "壬子" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_130_0010" ;
                      rdfs:label "문건16720629c"@ko .
@@ -20613,7 +20613,7 @@ seowon:doc_16720703 rdf:type owl:NamedIndividual ,
 依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 13 ;
-                    seowon:reignYearLabel "현종13년  (1672년)" ;
+                    seowon:reignYearLabel "현종13년 (1672년)" ;
                     seowon:sexagenaryYear "壬子" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_130_0020" ;
                     rdfs:label "문건16720703"@ko .
@@ -20648,7 +20648,7 @@ seowon:doc_16721128 rdf:type owl:NamedIndividual ,
 慶㝡次知 啓依允""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 13 ;
-                    seowon:reignYearLabel "현종13년  (1672년)" ;
+                    seowon:reignYearLabel "현종13년 (1672년)" ;
                     seowon:sexagenaryYear "壬子" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_130_0040" ;
                     rdfs:label "문건16721128"@ko .
@@ -20674,7 +20674,7 @@ seowon:doc_1672L0720 rdf:type owl:NamedIndividual ,
 享爲有置相考施行向事""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 13 ;
-                     seowon:reignYearLabel "현종13년  (1672년)" ;
+                     seowon:reignYearLabel "현종13년 (1672년)" ;
                      seowon:sexagenaryYear "壬子" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_130_0030" ;
                      rdfs:label "문건1672L0720"@ko .
@@ -20700,7 +20700,7 @@ seowon:doc_16730420a rdf:type owl:NamedIndividual ,
 之何如 康熙十二年四月二十二日右承旨臣安縝次知 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 14 ;
-                     seowon:reignYearLabel "현종14년  (1673년)" ;
+                     seowon:reignYearLabel "현종14년 (1673년)" ;
                      seowon:sexagenaryYear "癸丑" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_140_0010" ;
                      rdfs:label "문건16730420a"@ko .
@@ -20723,7 +20723,7 @@ seowon:doc_16730420b rdf:type owl:NamedIndividual ,
 允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 14 ;
-                     seowon:reignYearLabel "현종14년  (1673년)" ;
+                     seowon:reignYearLabel "현종14년 (1673년)" ;
                      seowon:sexagenaryYear "癸丑" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_140_0010" ;
                      rdfs:label "문건16730420b"@ko .
@@ -20744,7 +20744,7 @@ seowon:doc_16730420c rdf:type owl:NamedIndividual ,
 安縝次知 啓依允""" ;
                      seowon:reignMonarch "현종" ;
                      seowon:reignYear 14 ;
-                     seowon:reignYearLabel "현종14년  (1673년)" ;
+                     seowon:reignYearLabel "현종14년 (1673년)" ;
                      seowon:sexagenaryYear "癸丑" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_140_0010" ;
                      rdfs:label "문건16730420c"@ko .
@@ -20770,7 +20770,7 @@ seowon:doc_16730628 rdf:type owl:NamedIndividual ,
 規依呈文擧行爲去乎此意知委施行向事""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 14 ;
-                    seowon:reignYearLabel "현종14년  (1673년)" ;
+                    seowon:reignYearLabel "현종14년 (1673년)" ;
                     seowon:sexagenaryYear "癸丑" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_140_0020" ;
                     rdfs:label "문건16730628"@ko .
@@ -20814,7 +20814,7 @@ seowon:doc_16740214 rdf:type owl:NamedIndividual ,
 題辭內依移文施行向事""" ;
                     seowon:reignMonarch "현종" ;
                     seowon:reignYear 15 ;
-                    seowon:reignYearLabel "현종15년  (1674년)" ;
+                    seowon:reignYearLabel "현종15년 (1674년)" ;
                     seowon:sexagenaryYear "甲寅" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0030_150_0010" ;
                     rdfs:label "문건16740214"@ko .
@@ -20836,7 +20836,7 @@ seowon:doc_16750206 rdf:type owl:NamedIndividual ,
 依此爲之似當矣 上曰依爲之移文慶尙道""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 1 ;
-                    seowon:reignYearLabel "숙종 1년 (1675년)" ;
+                    seowon:reignYearLabel "숙종1년 (1675년)" ;
                     seowon:sexagenaryYear "乙卯" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_010_0010" ;
                     rdfs:label "문건16750206"@ko .
@@ -20861,7 +20861,7 @@ seowon:doc_16750926 rdf:type owl:NamedIndividual ,
 可知新揭賜額可也爲良如敎""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 1 ;
-                    seowon:reignYearLabel "숙종 1년 (1675년)" ;
+                    seowon:reignYearLabel "숙종1년 (1675년)" ;
                     seowon:sexagenaryYear "乙卯" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_010_0030" ;
                     rdfs:label "문건16750926"@ko .
@@ -20876,7 +20876,7 @@ seowon:doc_16750927 rdf:type owl:NamedIndividual ,
 撰述何如 啓依允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 1 ;
-                    seowon:reignYearLabel "숙종 1년 (1675년)" ;
+                    seowon:reignYearLabel "숙종1년 (1675년)" ;
                     seowon:sexagenaryYear "乙卯" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_010_0040" ;
                     rdfs:label "문건16750927"@ko .
@@ -20927,7 +20927,7 @@ seowon:doc_16750928 rdf:type owl:NamedIndividual ,
 各道各邑實着擧行何如 啓依允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 1 ;
-                    seowon:reignYearLabel "숙종 1년 (1675년)" ;
+                    seowon:reignYearLabel "숙종1년 (1675년)" ;
                     seowon:sexagenaryYear "乙卯" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_010_0050" ;
                     rdfs:label "문건16750928"@ko .
@@ -20955,7 +20955,7 @@ seowon:doc_16751004a rdf:type owl:NamedIndividual ,
 褒美之擧新揭額號爲良如敎""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 1 ;
-                     seowon:reignYearLabel "숙종 1년 (1675년)" ;
+                     seowon:reignYearLabel "숙종1년 (1675년)" ;
                      seowon:sexagenaryYear "乙卯" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_010_0060" ;
                      rdfs:label "문건16751004a"@ko .
@@ -20979,7 +20979,7 @@ seowon:doc_16751004b rdf:type owl:NamedIndividual ,
 如敎""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 1 ;
-                     seowon:reignYearLabel "숙종 1년 (1675년)" ;
+                     seowon:reignYearLabel "숙종1년 (1675년)" ;
                      seowon:sexagenaryYear "乙卯" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_010_0060" ;
                      rdfs:label "문건16751004b"@ko .
@@ -21013,7 +21013,7 @@ seowon:doc_16751004c rdf:type owl:NamedIndividual ,
 因領議政許榻前所啓還收""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 1 ;
-                     seowon:reignYearLabel "숙종 1년 (1675년)" ;
+                     seowon:reignYearLabel "숙종1년 (1675년)" ;
                      seowon:sexagenaryYear "乙卯" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_010_0060" ;
                      rdfs:label "문건16751004c"@ko .
@@ -21048,7 +21048,7 @@ seowon:doc_16751009 rdf:type owl:NamedIndividual ,
 士之言依願施行爲良如敎""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 1 ;
-                    seowon:reignYearLabel "숙종 1년 (1675년)" ;
+                    seowon:reignYearLabel "숙종1년 (1675년)" ;
                     seowon:sexagenaryYear "乙卯" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_010_0070" ;
                     rdfs:label "문건16751009"@ko .
@@ -21063,7 +21063,7 @@ seowon:doc_16751022 rdf:type owl:NamedIndividual ,
 淵 傳曰用末望""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 1 ;
-                    seowon:reignYearLabel "숙종 1년 (1675년)" ;
+                    seowon:reignYearLabel "숙종1년 (1675년)" ;
                     seowon:sexagenaryYear "乙卯" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_010_0080" ;
                     rdfs:label "문건16751022"@ko .
@@ -21081,7 +21081,7 @@ seowon:doc_1675L0507a rdf:type owl:NamedIndividual ,
 郞權震翰汰去何如 傳曰勿爲汰去姑先推考""" ;
                       seowon:reignMonarch "숙종" ;
                       seowon:reignYear 1 ;
-                      seowon:reignYearLabel "숙종 1년 (1675년)" ;
+                      seowon:reignYearLabel "숙종1년 (1675년)" ;
                       seowon:sexagenaryYear "乙卯" ;
                       seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_010_0020" ;
                       rdfs:label "문건1675L0507a"@ko .
@@ -21109,7 +21109,7 @@ seowon:doc_1675L0507b rdf:type owl:NamedIndividual ,
 良如敎參議不着""" ;
                       seowon:reignMonarch "숙종" ;
                       seowon:reignYear 1 ;
-                      seowon:reignYearLabel "숙종 1년 (1675년)" ;
+                      seowon:reignYearLabel "숙종1년 (1675년)" ;
                       seowon:sexagenaryYear "乙卯" ;
                       seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_010_0020" ;
                       rdfs:label "문건1675L0507b"@ko .
@@ -21137,7 +21137,7 @@ seowon:doc_16760110 rdf:type owl:NamedIndividual ,
 額號""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 2 ;
-                    seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                    seowon:reignYearLabel "숙종2년 (1676년)" ;
                     seowon:sexagenaryYear "丙辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0010" ;
                     rdfs:label "문건16760110"@ko .
@@ -21161,7 +21161,7 @@ seowon:doc_16760126 rdf:type owl:NamedIndividual ,
 擧行事過勅後分付備局禮曹兵曹""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 2 ;
-                    seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                    seowon:reignYearLabel "숙종2년 (1676년)" ;
                     seowon:sexagenaryYear "丙辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0020" ;
                     rdfs:label "문건16760126"@ko .
@@ -21176,7 +21176,7 @@ seowon:doc_16760202 rdf:type owl:NamedIndividual ,
 額號令藝文館製述事 榻前定奪""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 2 ;
-                    seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                    seowon:reignYearLabel "숙종2년 (1676년)" ;
                     seowon:sexagenaryYear "丙辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0030" ;
                     rdfs:label "문건16760202"@ko .
@@ -21207,7 +21207,7 @@ seowon:doc_16760213 rdf:type owl:NamedIndividual ,
 欠典諸儒亦甚歉然特爲賜額爲良如敎""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 2 ;
-                    seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                    seowon:reignYearLabel "숙종2년 (1676년)" ;
                     seowon:sexagenaryYear "丙辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0040" ;
                     rdfs:label "문건16760213"@ko .
@@ -21222,7 +21222,7 @@ seowon:doc_16760225 rdf:type owl:NamedIndividual ,
 製述何如 啓依允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 2 ;
-                    seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                    seowon:reignYearLabel "숙종2년 (1676년)" ;
                     seowon:sexagenaryYear "丙辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0050" ;
                     rdfs:label "문건16760225"@ko .
@@ -21240,7 +21240,7 @@ seowon:doc_16760315 rdf:type owl:NamedIndividual ,
 良如敎""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 2 ;
-                    seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                    seowon:reignYearLabel "숙종2년 (1676년)" ;
                     seowon:sexagenaryYear "丙辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0060" ;
                     rdfs:label "문건16760315"@ko .
@@ -21270,7 +21270,7 @@ seowon:doc_16760328 rdf:type owl:NamedIndividual ,
 如敎""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 2 ;
-                    seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                    seowon:reignYearLabel "숙종2년 (1676년)" ;
                     seowon:sexagenaryYear "丙辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0070" ;
                     rdfs:label "문건16760328"@ko .
@@ -21306,7 +21306,7 @@ seowon:doc_16760414 rdf:type owl:NamedIndividual ,
 爲良如敎""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 2 ;
-                    seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                    seowon:reignYearLabel "숙종2년 (1676년)" ;
                     seowon:sexagenaryYear "丙辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0080" ;
                     rdfs:label "문건16760414"@ko .
@@ -21321,7 +21321,7 @@ seowon:doc_16760416 rdf:type owl:NamedIndividual ,
 十五年四月十六日左副承旨臣南天澤次知 啓依允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 2 ;
-                    seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                    seowon:reignYearLabel "숙종2년 (1676년)" ;
                     seowon:sexagenaryYear "丙辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0090" ;
                     rdfs:label "문건16760416"@ko .
@@ -21350,7 +21350,7 @@ seowon:doc_16760505 rdf:type owl:NamedIndividual ,
 次知 啓依允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 2 ;
-                    seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                    seowon:reignYearLabel "숙종2년 (1676년)" ;
                     seowon:sexagenaryYear "丙辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0100" ;
                     rdfs:label "문건16760505"@ko .
@@ -21376,7 +21376,7 @@ seowon:doc_16760511a rdf:type owl:NamedIndividual ,
 承旨臣金德遠次知 啓依回啓施行爲良如敎""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 2 ;
-                     seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                     seowon:reignYearLabel "숙종2년 (1676년)" ;
                      seowon:sexagenaryYear "丙辰" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0110" ;
                      rdfs:label "문건16760511a"@ko .
@@ -21391,7 +21391,7 @@ seowon:doc_16760511b rdf:type owl:NamedIndividual ,
 撰述何如 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 2 ;
-                     seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                     seowon:reignYearLabel "숙종2년 (1676년)" ;
                      seowon:sexagenaryYear "丙辰" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0110" ;
                      rdfs:label "문건16760511b"@ko .
@@ -21413,7 +21413,7 @@ seowon:doc_16760511c rdf:type owl:NamedIndividual ,
 知 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 2 ;
-                     seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                     seowon:reignYearLabel "숙종2년 (1676년)" ;
                      seowon:sexagenaryYear "丙辰" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0110" ;
                      rdfs:label "문건16760511c"@ko .
@@ -21442,7 +21442,7 @@ seowon:doc_16760525 rdf:type owl:NamedIndividual ,
 依元""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 2 ;
-                    seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                    seowon:reignYearLabel "숙종2년 (1676년)" ;
                     seowon:sexagenaryYear "丙辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0120" ;
                     rdfs:label "문건16760525"@ko .
@@ -21472,7 +21472,7 @@ seowon:doc_16760813 rdf:type owl:NamedIndividual ,
 月初九日右承旨臣金▼(賓/灬)次知 啓依允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 2 ;
-                    seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                    seowon:reignYearLabel "숙종2년 (1676년)" ;
                     seowon:sexagenaryYear "丙辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0130" ;
                     rdfs:label "문건16760813"@ko .
@@ -21504,7 +21504,7 @@ seowon:doc_16760909a rdf:type owl:NamedIndividual ,
 金(賓/灬)次知 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 2 ;
-                     seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                     seowon:reignYearLabel "숙종2년 (1676년)" ;
                      seowon:sexagenaryYear "丙辰" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0140" ;
                      rdfs:label "문건16760909a"@ko .
@@ -21531,7 +21531,7 @@ seowon:doc_16760909b rdf:type owl:NamedIndividual ,
 特爲依願賜額爲良如敎""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 2 ;
-                     seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                     seowon:reignYearLabel "숙종2년 (1676년)" ;
                      seowon:sexagenaryYear "丙辰" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0140" ;
                      rdfs:label "문건16760909b"@ko .
@@ -21567,7 +21567,7 @@ seowon:doc_16761105 rdf:type owl:NamedIndividual ,
 額號疏內緣辭置之何如 康熙十五年十一月初五日右承旨臣丁昌燾次知啓依允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 2 ;
-                    seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                    seowon:reignYearLabel "숙종2년 (1676년)" ;
                     seowon:sexagenaryYear "丙辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0150" ;
                     rdfs:label "문건16761105"@ko .
@@ -21588,7 +21588,7 @@ seowon:doc_16761108 rdf:type owl:NamedIndividual ,
 承旨臣李宇鼎次知 啓依允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 2 ;
-                    seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                    seowon:reignYearLabel "숙종2년 (1676년)" ;
                     seowon:sexagenaryYear "丙辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0160" ;
                     rdfs:label "문건16761108"@ko .
@@ -21619,7 +21619,7 @@ seowon:doc_16761110 rdf:type owl:NamedIndividual ,
 稟處兵曹定奪""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 2 ;
-                    seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                    seowon:reignYearLabel "숙종2년 (1676년)" ;
                     seowon:sexagenaryYear "丙辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0170" ;
                     rdfs:label "문건16761110"@ko .
@@ -21636,7 +21636,7 @@ seowon:doc_16761211a rdf:type owl:NamedIndividual ,
 良如敎""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 2 ;
-                     seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                     seowon:reignYearLabel "숙종2년 (1676년)" ;
                      seowon:sexagenaryYear "丙辰" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0180" ;
                      rdfs:label "문건16761211a"@ko .
@@ -21653,7 +21653,7 @@ seowon:doc_16761211b rdf:type owl:NamedIndividual ,
 行爲良如敎""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 2 ;
-                     seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                     seowon:reignYearLabel "숙종2년 (1676년)" ;
                      seowon:sexagenaryYear "丙辰" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0180" ;
                      rdfs:label "문건16761211b"@ko .
@@ -21681,7 +21681,7 @@ seowon:doc_16761219 rdf:type owl:NamedIndividual ,
 文館撰定何如 傳曰允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 2 ;
-                    seowon:reignYearLabel "숙종 2년 (1676년)" ;
+                    seowon:reignYearLabel "숙종2년 (1676년)" ;
                     seowon:sexagenaryYear "丙辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_020_0190" ;
                     rdfs:label "문건16761219"@ko .
@@ -21699,7 +21699,7 @@ seowon:doc_16770204 rdf:type owl:NamedIndividual ,
 爲良如敎""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 3 ;
-                    seowon:reignYearLabel "숙종 3년 (1677년)" ;
+                    seowon:reignYearLabel "숙종3년 (1677년)" ;
                     seowon:sexagenaryYear "丁巳" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_030_0010" ;
                     rdfs:label "문건16770204"@ko .
@@ -21734,7 +21734,7 @@ seowon:doc_16770423a rdf:type owl:NamedIndividual ,
 爲良如敎""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 3 ;
-                     seowon:reignYearLabel "숙종 3년 (1677년)" ;
+                     seowon:reignYearLabel "숙종3년 (1677년)" ;
                      seowon:sexagenaryYear "丁巳" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_030_0020" ;
                      rdfs:label "문건16770423a"@ko .
@@ -21770,7 +21770,7 @@ seowon:doc_16770423b rdf:type owl:NamedIndividual ,
 爲良如敎""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 3 ;
-                     seowon:reignYearLabel "숙종 3년 (1677년)" ;
+                     seowon:reignYearLabel "숙종3년 (1677년)" ;
                      seowon:sexagenaryYear "丁巳" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_030_0020" ;
                      rdfs:label "문건16770423b"@ko .
@@ -21798,7 +21798,7 @@ seowon:doc_16770423c rdf:type owl:NamedIndividual ,
 祠爲良如敎""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 3 ;
-                     seowon:reignYearLabel "숙종 3년 (1677년)" ;
+                     seowon:reignYearLabel "숙종3년 (1677년)" ;
                      seowon:sexagenaryYear "丁巳" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_030_0020" ;
                      rdfs:label "문건16770423c"@ko .
@@ -21828,7 +21828,7 @@ seowon:doc_16770423d rdf:type owl:NamedIndividual ,
 何如 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 3 ;
-                     seowon:reignYearLabel "숙종 3년 (1677년)" ;
+                     seowon:reignYearLabel "숙종3년 (1677년)" ;
                      seowon:sexagenaryYear "丁巳" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_030_0020" ;
                      rdfs:label "문건16770423d"@ko .
@@ -21858,7 +21858,7 @@ seowon:doc_16770522 rdf:type owl:NamedIndividual ,
 介淸書院復設可也""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 3 ;
-                    seowon:reignYearLabel "숙종 3년 (1677년)" ;
+                    seowon:reignYearLabel "숙종3년 (1677년)" ;
                     seowon:sexagenaryYear "丁巳" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_030_0030" ;
                     rdfs:label "문건16770522"@ko .
@@ -21875,7 +21875,7 @@ seowon:doc_16771112 rdf:type owl:NamedIndividual ,
 額致祭以除京官往來廚傳之弊何如 傳曰允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 3 ;
-                    seowon:reignYearLabel "숙종 3년 (1677년)" ;
+                    seowon:reignYearLabel "숙종3년 (1677년)" ;
                     seowon:sexagenaryYear "丁巳" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_030_0040" ;
                     rdfs:label "문건16771112"@ko .
@@ -21897,7 +21897,7 @@ seowon:doc_16771127a rdf:type owl:NamedIndividual ,
 沆次知 啓依回 啓施行爲良如敎""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 3 ;
-                     seowon:reignYearLabel "숙종 3년 (1677년)" ;
+                     seowon:reignYearLabel "숙종3년 (1677년)" ;
                      seowon:sexagenaryYear "丁巳" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_030_0050" ;
                      rdfs:label "문건16771127a"@ko .
@@ -21923,7 +21923,7 @@ seowon:doc_16771127b rdf:type owl:NamedIndividual ,
 良如敎""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 3 ;
-                     seowon:reignYearLabel "숙종 3년 (1677년)" ;
+                     seowon:reignYearLabel "숙종3년 (1677년)" ;
                      seowon:sexagenaryYear "丁巳" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_030_0050" ;
                      rdfs:label "문건16771127b"@ko .
@@ -21938,7 +21938,7 @@ seowon:doc_16771127c rdf:type owl:NamedIndividual ,
 如 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 3 ;
-                     seowon:reignYearLabel "숙종 3년 (1677년)" ;
+                     seowon:reignYearLabel "숙종3년 (1677년)" ;
                      seowon:sexagenaryYear "丁巳" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_030_0050" ;
                      rdfs:label "문건16771127c"@ko .
@@ -21955,7 +21955,7 @@ seowon:doc_16780304 rdf:type owl:NamedIndividual ,
 依所啓施行爲良如敎""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 4 ;
-                    seowon:reignYearLabel "숙종 4년 (1678년)" ;
+                    seowon:reignYearLabel "숙종4년 (1678년)" ;
                     seowon:sexagenaryYear "戊午" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_040_0010" ;
                     rdfs:label "문건16780304"@ko .
@@ -21979,7 +21979,7 @@ seowon:doc_16780315a rdf:type owl:NamedIndividual ,
 旣已宣額之後不得疊賜明有受敎勿施爲良如敎""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 4 ;
-                     seowon:reignYearLabel "숙종 4년 (1678년)" ;
+                     seowon:reignYearLabel "숙종4년 (1678년)" ;
                      seowon:sexagenaryYear "戊午" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_040_0020" ;
                      rdfs:label "문건16780315a"@ko .
@@ -22001,7 +22001,7 @@ seowon:doc_16780315b rdf:type owl:NamedIndividual ,
 日右承旨臣李沆次知 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 4 ;
-                     seowon:reignYearLabel "숙종 4년 (1678년)" ;
+                     seowon:reignYearLabel "숙종4년 (1678년)" ;
                      seowon:sexagenaryYear "戊午" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_040_0020" ;
                      rdfs:label "문건16780315b"@ko .
@@ -22021,7 +22021,7 @@ seowon:doc_16780315c rdf:type owl:NamedIndividual ,
 辭緣置之何如啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 4 ;
-                     seowon:reignYearLabel "숙종 4년 (1678년)" ;
+                     seowon:reignYearLabel "숙종4년 (1678년)" ;
                      seowon:sexagenaryYear "戊午" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_040_0020" ;
                      rdfs:label "문건16780315c"@ko .
@@ -22052,7 +22052,7 @@ seowon:doc_16780420a rdf:type owl:NamedIndividual ,
 益次知 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 4 ;
-                     seowon:reignYearLabel "숙종 4년 (1678년)" ;
+                     seowon:reignYearLabel "숙종4년 (1678년)" ;
                      seowon:sexagenaryYear "戊午" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_040_0030" ;
                      rdfs:label "문건16780420a"@ko .
@@ -22074,7 +22074,7 @@ seowon:doc_16780420b rdf:type owl:NamedIndividual ,
 同副承旨臣兪夏益次知 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 4 ;
-                     seowon:reignYearLabel "숙종 4년 (1678년)" ;
+                     seowon:reignYearLabel "숙종4년 (1678년)" ;
                      seowon:sexagenaryYear "戊午" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_040_0030" ;
                      rdfs:label "문건16780420b"@ko .
@@ -22108,7 +22108,7 @@ seowon:doc_16781104 rdf:type owl:NamedIndividual ,
 令藝文館撰定何如 啓依允移送翰院""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 4 ;
-                    seowon:reignYearLabel "숙종 4년 (1678년)" ;
+                    seowon:reignYearLabel "숙종4년 (1678년)" ;
                     seowon:sexagenaryYear "戊午" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_040_0040" ;
                     rdfs:label "문건16781104"@ko .
@@ -22141,7 +22141,7 @@ seowon:doc_16791205 rdf:type owl:NamedIndividual ,
 奉祀孫其弟特爲除職可也吏曹 戶曹 禮曹""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 5 ;
-                    seowon:reignYearLabel "숙종 5년 (1679년)" ;
+                    seowon:reignYearLabel "숙종5년 (1679년)" ;
                     seowon:sexagenaryYear "己未" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_050_0010" ;
                     rdfs:label "문건16791205"@ko .
@@ -22183,7 +22183,7 @@ seowon:doc_16791225 rdf:type owl:NamedIndividual ,
 年十二月二十八日左承旨臣鄭樸次知 啓依允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 5 ;
-                    seowon:reignYearLabel "숙종 5년 (1679년)" ;
+                    seowon:reignYearLabel "숙종5년 (1679년)" ;
                     seowon:sexagenaryYear "己未" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_050_0020" ;
                     rdfs:label "문건16791225"@ko .
@@ -22207,7 +22207,7 @@ seowon:doc_16800118 rdf:type owl:NamedIndividual ,
 額爲良如敎""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 6 ;
-                    seowon:reignYearLabel "숙종 6년 (1680년)" ;
+                    seowon:reignYearLabel "숙종6년 (1680년)" ;
                     seowon:sexagenaryYear "庚申" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_060_0010" ;
                     rdfs:label "문건16800118"@ko .
@@ -22223,7 +22223,7 @@ seowon:doc_16800120 rdf:type owl:NamedIndividual ,
 原粘目移送藝文館""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 6 ;
-                    seowon:reignYearLabel "숙종 6년 (1680년)" ;
+                    seowon:reignYearLabel "숙종6년 (1680년)" ;
                     seowon:sexagenaryYear "庚申" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_060_0020" ;
                     rdfs:label "문건16800120"@ko .
@@ -22244,7 +22244,7 @@ seowon:doc_16800308a rdf:type owl:NamedIndividual ,
 朴純次知 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 6 ;
-                     seowon:reignYearLabel "숙종 6년 (1680년)" ;
+                     seowon:reignYearLabel "숙종6년 (1680년)" ;
                      seowon:sexagenaryYear "庚申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_060_0030" ;
                      rdfs:label "문건16800308a"@ko .
@@ -22273,7 +22273,7 @@ seowon:doc_16800308b rdf:type owl:NamedIndividual ,
 月初八日右承旨臣朴純次知 啓依""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 6 ;
-                     seowon:reignYearLabel "숙종 6년 (1680년)" ;
+                     seowon:reignYearLabel "숙종6년 (1680년)" ;
                      seowon:sexagenaryYear "庚申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_060_0030" ;
                      rdfs:label "문건16800308b"@ko .
@@ -22304,7 +22304,7 @@ seowon:doc_16800308c rdf:type owl:NamedIndividual ,
 月初八日右承旨臣朴純次知 啓特爲 賜額爲良如敎""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 6 ;
-                     seowon:reignYearLabel "숙종 6년 (1680년)" ;
+                     seowon:reignYearLabel "숙종6년 (1680년)" ;
                      seowon:sexagenaryYear "庚申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_060_0030" ;
                      rdfs:label "문건16800308c"@ko .
@@ -22320,7 +22320,7 @@ seowon:doc_16800308d rdf:type owl:NamedIndividual ,
 厚命次知 啓依允原粘目移送藝文館""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 6 ;
-                     seowon:reignYearLabel "숙종 6년 (1680년)" ;
+                     seowon:reignYearLabel "숙종6년 (1680년)" ;
                      seowon:sexagenaryYear "庚申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_060_0030" ;
                      rdfs:label "문건16800308d"@ko .
@@ -22345,7 +22345,7 @@ seowon:doc_16800327 rdf:type owl:NamedIndividual ,
 同副承旨臣朴泰尙次知 啓依允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 6 ;
-                    seowon:reignYearLabel "숙종 6년 (1680년)" ;
+                    seowon:reignYearLabel "숙종6년 (1680년)" ;
                     seowon:sexagenaryYear "庚申" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_060_0040" ;
                     rdfs:label "문건16800327"@ko .
@@ -22373,7 +22373,7 @@ seowon:doc_16800512 rdf:type owl:NamedIndividual ,
 十二日右承旨臣鄭載禧次知 啓依允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 6 ;
-                    seowon:reignYearLabel "숙종 6년 (1680년)" ;
+                    seowon:reignYearLabel "숙종6년 (1680년)" ;
                     seowon:sexagenaryYear "庚申" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_060_0050" ;
                     rdfs:label "문건16800512"@ko .
@@ -22392,7 +22392,7 @@ seowon:doc_16800523 rdf:type owl:NamedIndividual ,
 上曰勿爲收議""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 6 ;
-                    seowon:reignYearLabel "숙종 6년 (1680년)" ;
+                    seowon:reignYearLabel "숙종6년 (1680년)" ;
                     seowon:sexagenaryYear "庚申" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_060_0060" ;
                     rdfs:label "문건16800523"@ko .
@@ -22407,7 +22407,7 @@ seowon:doc_16800909 rdf:type owl:NamedIndividual ,
 爲 啓下矣 敎書及額號依前例令藝文館撰述何如 啓""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 6 ;
-                    seowon:reignYearLabel "숙종 6년 (1680년)" ;
+                    seowon:reignYearLabel "숙종6년 (1680년)" ;
                     seowon:sexagenaryYear "庚申" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_060_0090" ;
                     rdfs:label "문건16800909"@ko .
@@ -22429,7 +22429,7 @@ seowon:doc_16800914 rdf:type owl:NamedIndividual ,
 全彭齡郭詩等祠宇卽爲毁撤爲白遣緣由馳 啓事""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 6 ;
-                    seowon:reignYearLabel "숙종 6년 (1680년)" ;
+                    seowon:reignYearLabel "숙종6년 (1680년)" ;
                     seowon:sexagenaryYear "庚申" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_060_0100" ;
                     rdfs:label "문건16800914"@ko .
@@ -22444,7 +22444,7 @@ seowon:doc_16801212 rdf:type owl:NamedIndividual ,
 享祠宇額號望 義烈落點 壯烈 愍忠""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 6 ;
-                    seowon:reignYearLabel "숙종 6년 (1680년)" ;
+                    seowon:reignYearLabel "숙종6년 (1680년)" ;
                     seowon:sexagenaryYear "庚申" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_060_0110" ;
                     rdfs:label "문건16801212"@ko .
@@ -22476,7 +22476,7 @@ seowon:doc_16801226 rdf:type owl:NamedIndividual ,
 屬緣由幷以謹具啓 聞事""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 6 ;
-                    seowon:reignYearLabel "숙종 6년 (1680년)" ;
+                    seowon:reignYearLabel "숙종6년 (1680년)" ;
                     seowon:sexagenaryYear "庚申" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_060_0120" ;
                     rdfs:label "문건16801226"@ko .
@@ -22540,7 +22540,7 @@ seowon:doc_1680L0823a rdf:type owl:NamedIndividual ,
 同副承旨臣尹趾善次知 啓依允""" ;
                       seowon:reignMonarch "숙종" ;
                       seowon:reignYear 6 ;
-                      seowon:reignYearLabel "숙종 6년 (1680년)" ;
+                      seowon:reignYearLabel "숙종6년 (1680년)" ;
                       seowon:sexagenaryYear "庚申" ;
                       seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_060_0070" ;
                       rdfs:label "문건1680L0823a"@ko .
@@ -22585,7 +22585,7 @@ seowon:doc_1680L0823b rdf:type owl:NamedIndividual ,
 良如敎原粘目移送刑曹""" ;
                       seowon:reignMonarch "숙종" ;
                       seowon:reignYear 6 ;
-                      seowon:reignYearLabel "숙종 6년 (1680년)" ;
+                      seowon:reignYearLabel "숙종6년 (1680년)" ;
                       seowon:sexagenaryYear "庚申" ;
                       seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_060_0070" ;
                       rdfs:label "문건1680L0823b"@ko .
@@ -22652,7 +22652,7 @@ seowon:doc_1680L0825 rdf:type owl:NamedIndividual ,
 此 上裁何如 傳曰特爲贈職賜額以示褒奬之意""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 6 ;
-                     seowon:reignYearLabel "숙종 6년 (1680년)" ;
+                     seowon:reignYearLabel "숙종6년 (1680년)" ;
                      seowon:sexagenaryYear "庚申" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_060_0080" ;
                      rdfs:label "문건1680L0825"@ko .
@@ -22674,7 +22674,7 @@ seowon:doc_16810105 rdf:type owl:NamedIndividual ,
 裁何如康熙二十年正月初五日右承旨臣尹趾善次知 啓特爲合享""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0010" ;
                     rdfs:label "문건16810105"@ko .
@@ -22697,7 +22697,7 @@ seowon:doc_16810114 rdf:type owl:NamedIndividual ,
 以置其畫像可也戶曹 禮曹""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0020" ;
                     rdfs:label "문건16810114"@ko .
@@ -22762,7 +22762,7 @@ seowon:doc_16810120 rdf:type owl:NamedIndividual ,
 渠旣以侕爲名以儒罰從重科斷向事""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0030" ;
                     rdfs:label "문건16810120"@ko .
@@ -22793,7 +22793,7 @@ seowon:doc_16810204 rdf:type owl:NamedIndividual ,
 洪翼漢 尹集 吳達濟也""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0040" ;
                     rdfs:label "문건16810204"@ko .
@@ -22810,7 +22810,7 @@ seowon:doc_16810209 rdf:type owl:NamedIndividual ,
 竝享而額號及 敎書亦令藝文館撰出何如 傳曰允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0050" ;
                     rdfs:label "문건16810209"@ko .
@@ -22883,7 +22883,7 @@ seowon:doc_16810303 rdf:type owl:NamedIndividual ,
 于鄭夢周祠宇以示崇賢顯忠之意""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0060" ;
                     rdfs:label "문건16810303"@ko .
@@ -22908,7 +22908,7 @@ seowon:doc_16810309 rdf:type owl:NamedIndividual ,
 大其奴婢勿爲屬驛竝令還給鄕校書院可也""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0070" ;
                     rdfs:label "문건16810309"@ko .
@@ -22935,7 +22935,7 @@ seowon:doc_16810325a rdf:type owl:NamedIndividual ,
 亦 敎書及額號令藝文館撰出何如 啓依允原粘目""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0080" ;
                      rdfs:label "문건16810325a"@ko .
@@ -22964,7 +22964,7 @@ seowon:doc_16810325b rdf:type owl:NamedIndividual ,
 有亦 敎書及額號令藝文館撰出何如 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0080" ;
                      rdfs:label "문건16810325b"@ko .
@@ -22986,7 +22986,7 @@ seowon:doc_16810325c rdf:type owl:NamedIndividual ,
 熙二十年三月二十七日右承旨臣崔逸次知 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0080" ;
                      rdfs:label "문건16810325c"@ko .
@@ -23009,7 +23009,7 @@ seowon:doc_16810405 rdf:type owl:NamedIndividual ,
 知 啓依允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0090" ;
                     rdfs:label "문건16810405"@ko .
@@ -23042,7 +23042,7 @@ seowon:doc_16810409 rdf:type owl:NamedIndividual ,
 康熙二十年四月初九日同副承旨臣洪萬鍾次知 啓依允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0100" ;
                     rdfs:label "문건16810409"@ko .
@@ -23065,7 +23065,7 @@ seowon:doc_16810428 rdf:type owl:NamedIndividual ,
 左承旨臣崔逸次知 啓依議施行爲良如敎""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0110" ;
                     rdfs:label "문건16810428"@ko .
@@ -23089,7 +23089,7 @@ seowon:doc_16810505a rdf:type owl:NamedIndividual ,
 撰述何如 啓依允原粘目移送藝文館""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0120" ;
                      rdfs:label "문건16810505a"@ko .
@@ -23116,7 +23116,7 @@ seowon:doc_16810505b rdf:type owl:NamedIndividual ,
 承旨臣崔逸次知 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0120" ;
                      rdfs:label "문건16810505b"@ko .
@@ -23140,7 +23140,7 @@ seowon:doc_16810505c rdf:type owl:NamedIndividual ,
 逸次知 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0120" ;
                      rdfs:label "문건16810505c"@ko .
@@ -23176,7 +23176,7 @@ seowon:doc_16810505d rdf:type owl:NamedIndividual ,
 初五日左承旨臣崔逸次知 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0120" ;
                      rdfs:label "문건16810505d"@ko .
@@ -23198,7 +23198,7 @@ seowon:doc_16810505e rdf:type owl:NamedIndividual ,
 康熙二十年五月初五日左承旨臣崔逸次知 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0120" ;
                      rdfs:label "문건16810505e"@ko .
@@ -23222,7 +23222,7 @@ seowon:doc_16810512 rdf:type owl:NamedIndividual ,
 次 知 啓依允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0130" ;
                     rdfs:label "문건16810512"@ko .
@@ -23240,7 +23240,7 @@ seowon:doc_16810602 rdf:type owl:NamedIndividual ,
 廟堂 稟處""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0140" ;
                     rdfs:label "문건16810602"@ko .
@@ -23266,7 +23266,7 @@ seowon:doc_16810629a rdf:type owl:NamedIndividual ,
 二十九日右副承旨臣李寅煥次知 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0150" ;
                      rdfs:label "문건16810629a"@ko .
@@ -23317,7 +23317,7 @@ seowon:doc_16810629b rdf:type owl:NamedIndividual ,
 議別構祠宇以享之宜矣爲良如敎""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0150" ;
                      rdfs:label "문건16810629b"@ko .
@@ -23353,7 +23353,7 @@ seowon:doc_16810726 rdf:type owl:NamedIndividual ,
 二十六日同副承旨臣李濡次知 啓依允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0160" ;
                     rdfs:label "문건16810726"@ko .
@@ -23372,7 +23372,7 @@ seowon:doc_16810917 rdf:type owl:NamedIndividual ,
 諸生請願如此則院額更爲擬入可也""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0170" ;
                     rdfs:label "문건16810917"@ko .
@@ -23402,7 +23402,7 @@ seowon:doc_16811108 rdf:type owl:NamedIndividual ,
 爲良如敎""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0180" ;
                     rdfs:label "문건16811108"@ko .
@@ -23438,7 +23438,7 @@ seowon:doc_16811109 rdf:type owl:NamedIndividual ,
 康熙二十年十一月初九日右承旨臣李寅煥次知 啓依允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0190" ;
                     rdfs:label "문건16811109"@ko .
@@ -23454,7 +23454,7 @@ seowon:doc_16811123 rdf:type owl:NamedIndividual ,
 文令藝文館改以撰進何如 傳曰允""" ;
                     seowon:reignMonarch "숙종" ;
                     seowon:reignYear 7 ;
-                    seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                    seowon:reignYearLabel "숙종7년 (1681년)" ;
                     seowon:sexagenaryYear "辛酉" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0200" ;
                     rdfs:label "문건16811123"@ko .
@@ -23483,7 +23483,7 @@ seowon:doc_16811124a rdf:type owl:NamedIndividual ,
 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0210" ;
                      rdfs:label "문건16811124a"@ko .
@@ -23506,7 +23506,7 @@ seowon:doc_16811124b rdf:type owl:NamedIndividual ,
 今姑置之何如 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0210" ;
                      rdfs:label "문건16811124b"@ko .
@@ -23532,7 +23532,7 @@ seowon:doc_16811124c rdf:type owl:NamedIndividual ,
 自下更難容議疏內辭緣今姑置之何如 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0210" ;
                      rdfs:label "문건16811124c"@ko .
@@ -23557,7 +23557,7 @@ seowon:doc_16811124d rdf:type owl:NamedIndividual ,
 今姑置之何如 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0210" ;
                      rdfs:label "문건16811124d"@ko .
@@ -23585,7 +23585,7 @@ seowon:doc_16811124e rdf:type owl:NamedIndividual ,
 曹更難容議疏內辭緣今姑置之何如 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0210" ;
                      rdfs:label "문건16811124e"@ko .
@@ -23612,7 +23612,7 @@ seowon:doc_16811124f rdf:type owl:NamedIndividual ,
 定奪疏內辭緣今姑置之何如 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0210" ;
                      rdfs:label "문건16811124f"@ko .
@@ -23650,7 +23650,7 @@ seowon:doc_16811124g rdf:type owl:NamedIndividual ,
 辭緣今姑置之何如 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0210" ;
                      rdfs:label "문건16811124g"@ko .
@@ -23676,7 +23676,7 @@ seowon:doc_16811124h rdf:type owl:NamedIndividual ,
 書院有異又非新設之比 特爲賜額爲良如敎""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0210" ;
                      rdfs:label "문건16811124h"@ko .
@@ -23691,7 +23691,7 @@ seowon:doc_16811124i rdf:type owl:NamedIndividual ,
 文館撰述何如 啓依允原粘目移送藝文館""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0210" ;
                      rdfs:label "문건16811124i"@ko .
@@ -23719,7 +23719,7 @@ seowon:doc_16811124j rdf:type owl:NamedIndividual ,
 今姑置之何如 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0210" ;
                      rdfs:label "문건16811124j"@ko .
@@ -23745,7 +23745,7 @@ seowon:doc_16811124k rdf:type owl:NamedIndividual ,
 行而宣 賜額號何如 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0210" ;
                      rdfs:label "문건16811124k"@ko .
@@ -23780,7 +23780,7 @@ seowon:doc_16811124l rdf:type owl:NamedIndividual ,
 如 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0210" ;
                      rdfs:label "문건16811124l"@ko .
@@ -23810,7 +23810,7 @@ seowon:doc_16811124m rdf:type owl:NamedIndividual ,
 亦非儒生輩所敢陳請疏內辭緣置之何如 啓依允""" ;
                      seowon:reignMonarch "숙종" ;
                      seowon:reignYear 7 ;
-                     seowon:reignYearLabel "숙종 7년 (1681년)" ;
+                     seowon:reignYearLabel "숙종7년 (1681년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0040_070_0210" ;
                      rdfs:label "문건16811124m"@ko .
@@ -30281,7 +30281,7 @@ seowon:doc_17200905 rdf:type owl:NamedIndividual ,
                     seowon:dateLabel "1720년(숙종46/경종즉위, 庚子) 9월5일" ;
                     seowon:gregorianDate "1720-09-05"^^xsd:date ;
                     seowon:originalText "曹啓目粘連觀此館學生員李箕重等上疏則以爲何蕃陳東 歐陽徹蕫養立祠事 先大王旣有成命而因循荏苒以至今日 今又書之誌文永傳來後而旣不能奉承明命只載文字以垂無 窮實有歉於我 殿下丕承之道而 先大王至意將未免湮沒之 歸豈不大可懼哉玆事緊重不容少綾必於 因山前擧行然 後 先大王之志可以克成誌文之語可以歸實亟下臣等之疏該 曹仍降速行之命俾無後時之歎亦爲白有臥乎所四人之忠義節 槪已悉於當初大臣收議中今不須贅陳而先大王特軫忠節非 士習之道欲爲何蕃等三人別立小祠於成均之傍者可以見大聖人 作爲出尋常萬萬而又因可合同祠人收議之敎大臣以晋朝蕫養 爲對一體竝祀事命下之後其時因臺啓聖廟創建姑爲待秋營建是 白如可尙今遷就士論之嗟惜盛典之欠關誠如儒生之疏陳是白乎旀 況今旣載於幽宮之誌則尤不當一向遷就使 先大王當日盛意久不奉 行是白置四人之祠速令建立於成均館傍近便地之意分付該曹何如 康熙五十九年九月初五日右承旨權熀次知 啓依允" ;
-                    seowon:reignMonarch "경종년" ;
+                    seowon:reignMonarch "경종" ;
                     seowon:reignYearLabel "경종즉위년 (1720년)" ;
                     seowon:sexagenaryYear "庚子" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0050_010_0010" ;
@@ -30294,7 +30294,7 @@ seowon:doc_17200908 rdf:type owl:NamedIndividual ,
                     seowon:dateLabel "1720년(숙종46/경종즉위, 庚子) 9월8일" ;
                     seowon:gregorianDate "1720-09-08"^^xsd:date ;
                     seowon:originalText "今九月初七日藥房入診時都提調金□□所啓伏見禮曹啓目因館 學儒生之疏何蕃等祠宇建立事覆奏蒙允矣此乃 先朝成命而 至今不得擧行者蓋以國家多事連歲荒►◄凶而然而先 大王崇 奬節義之意終未及奉承於臨御之日此多士之所追限而仰請者也 但卽今上下大小方專意於 山陵大役而修理亦極浩大財力 工匠萬無推移竝擧之勢設令不計他事卽今始役日晷 漸短寒事不遠終難及於 國葬前畢役旣不及於葬前 則亦不必倉卒苟完稍寬期限鳩材聚工之後始役恐亦不晩 何蕃等祠宇之役今姑差退何如 上曰可也 禮曹戶曹成均館繕工監" ;
-                    seowon:reignMonarch "경종년" ;
+                    seowon:reignMonarch "경종" ;
                     seowon:reignYearLabel "경종즉위년 (1720년)" ;
                     seowon:sexagenaryYear "庚子" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0050_010_0020" ;
@@ -30307,7 +30307,7 @@ seowon:doc_17201206a rdf:type owl:NamedIndividual ,
                      seowon:dateLabel "1720년(숙종46/경종즉위, 庚子) 12월6일" ;
                      seowon:gregorianDate "1720-12-06"^^xsd:date ;
                      seowon:originalText "備邊司 啓目觀此咸鏡監司尹□□狀啓則都事巡講時院生 與校生一體考講事定奪行關爲白有臥乎所校生旣有考講之規則院 生一體考講事理當然是白乎矣今年又未免凶流散一不還集卽今急 務惟在於慰撫安集校生考講不可不依例擧行是白乎乃院生段今 姑停講待年擧行實合事宜令廟堂稟旨分寸爲白有臥乎所校生 院生考講之規或行或否事涉不均是白乎等以一體考講事前已 定奪分付爲白有如乎院生輩創見試講之事皆懷駭散之意民 習誠爲可該是白在果道臣旣已無以收拾爲慮有此停講之請今 年乙良院生考講姑爲停止待明秋爲始擧行之意回移何如啓依允" ;
-                     seowon:reignMonarch "경종년" ;
+                     seowon:reignMonarch "경종" ;
                      seowon:reignYearLabel "경종즉위년 (1720년)" ;
                      seowon:sexagenaryYear "庚子" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0050_010_0030" ;
@@ -30321,7 +30321,7 @@ seowon:doc_17201206b rdf:type owl:NamedIndividual ,
                      seowon:dateLabel "1720년(숙종46/경종즉위, 庚子) 12월6일" ;
                      seowon:gregorianDate "1720-12-06"^^xsd:date ;
                      seowon:originalText "曹 啓目粘連 達下是白有亦觀此黃州幼學李馨燦等書 辭則因所居之邑白鹿洞偶合於朱子講業之所故創建廟宇以朱 子主享又以先正臣文敬公金宏弼文成公李珥配食而請額之擧因 循未果今至百五十餘年特令該曹依施行請使遐方尊賢之地獲 蒙 恩號亦爲白有臥乎所因地名之偶合立祠享祀非今斯今則 此一段固無可論是白乎旀朱子書院曾前旣有建立處則當此疊 設禁斷令嚴之日似不當輕許賜號是白乎矣此則創建於百年之 前事在令前不翅久遠哛喩 朝家之設禁者蓋慮有弊民力而 創建百年之餘廟貌皆傷規模俱設已無追後生弊之慮是白乎 旀且念本州僻在海關之間民俗貿貿士風不振以萬家大都無一 俎豆之處今若從其嚮風慕賢之誠特賜 恩額使一方章甫有 所興起似合事宜是白乎矣事係 恩典自下不敢擅便 上裁何如 康熙五十九年十二月初六日右副承旨臣鄭亨益次知啓特爲賜額 爲良如敎事據曹 啓目粘連判下是白有亦 敎書額號令藝文 館撰出何如康熙五十九年十二月初七日左承旨兪崇次知 啓依允" ;
-                     seowon:reignMonarch "경종년" ;
+                     seowon:reignMonarch "경종" ;
                      seowon:reignYearLabel "경종즉위년 (1720년)" ;
                      seowon:sexagenaryYear "庚子" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0050_010_0030" ;
@@ -30334,7 +30334,7 @@ seowon:doc_17201210 rdf:type owl:NamedIndividual ,
                     seowon:dateLabel "1720년(숙종46/경종즉위, 庚子) 12월10일" ;
                     seowon:gregorianDate "1720-12-10"^^xsd:date ;
                     seowon:originalText "藝文館黃海道黃州牧白鹿洞朱子書院額號望 白鹿 雲谷 天柱 康熙五十九年十二月初十日落點" ;
-                    seowon:reignMonarch "경종년" ;
+                    seowon:reignMonarch "경종" ;
                     seowon:reignYearLabel "경종즉위년 (1720년)" ;
                     seowon:sexagenaryYear "庚子" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0050_010_0040" ;
@@ -31421,8 +31421,9 @@ seowon:doc_17240113b rdf:type owl:NamedIndividual ,
                      seowon:dateLabel "1724년(경종4/영조즉위, 甲辰) 1월13일" ;
                      seowon:gregorianDate "1724-01-13"^^xsd:date ;
                      seowon:originalText "大司成■■■曰書院事卽已開端小臣亦有所懷矣 小臣曾以此事陳疏或筵奏癸未受敎後疊設書院一 倂撤毁事行會各道而今聞先正臣尹拯書院疊設 於忠州礪山星州密陽等地或開基鳩材或已營建 云斯文事雖重 朝家禁令旣嚴則士子輩安敢乃 爾先正臣尹拯書院旣設於洪州今將奉安請額此則朝 家之所知而此外書院不宜一任其冒禁營建臣於先正 尊慕之誠不後於他人而朝家令甲甚重分付於三道 監司使之刻期撤毁禁斷擧行形止卽爲狀聞而若或 有違令不撤者地方官及院任從重論罪恐合事宜敢 此仰達 上曰依爲之" ;
-                     seowon:reignMonarch "경종/영조즉위" ;
+                     seowon:reignMonarch "경종" ;
                      seowon:reignYear 4 ;
+                     seowon:reignYearLabel "경종4년 (1724년)" ;
                      seowon:sexagenaryYear "甲辰" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0050_050_0010" ;
                      rdfs:label "문건17240113b"@ko .
@@ -31850,7 +31851,7 @@ seowon:doc_17240926 rdf:type owl:NamedIndividual ,
                     seowon:dateLabel "1724년(경종4/영조즉위, 甲辰) 9월26일" ;
                     seowon:gregorianDate "1724-09-26"^^xsd:date ;
                     seowon:originalText "忠淸道扶餘縣監牒呈內本道巡察使關據本縣浮山書院 額板依關文上送事據 堂上手決內此非上送本曹之事是乎 等以還爲下送爲去乎自本縣毁去宜當向事" ;
-                    seowon:reignMonarch "영조년" ;
+                    seowon:reignMonarch "영조" ;
                     seowon:reignYearLabel "영조즉위년 (1724년)" ;
                     seowon:sexagenaryYear "甲辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0060_010_0010" ;
@@ -31863,7 +31864,7 @@ seowon:doc_17240928 rdf:type owl:NamedIndividual ,
                     seowon:dateLabel "1724년(경종4/영조즉위, 甲辰) 9월28일" ;
                     seowon:gregorianDate "1724-09-28"^^xsd:date ;
                     seowon:originalText "曹 啓目云云觀此慶尙前監司金東弼狀 啓則諸道書院 冒屬爲今日難救之弊如鹽盆漁箭僧舍閑丁亦多投屬而事 關學校莫敢誰何今此永儒之憑籍校院之事敢售誣辱之 計者風習可該是白乎矣院儒招辭中內賜 啓下文跡明有禮 曹關文云該曹必有可據文籍査實還給在所不已如其不 然則亦不可不明覈知委俾絶紛挐之端論罪首倡之人以嚴 紀綱請令該曹査考文書稟旨分付亦爲白有臥乎所所謂 內賜文書本曹所在文籍多般考出是白乎矣元無可 據者是白在果勿論內賜與否書院劃給田結頃因筵臣 及大臣所達一倂還屬於本官使書院不敢更爲干預事 定奪分付則今此所爭位田雖或可據文籍是白良置 旣屬本官則非院儒所可干預是白遣永儒之因此訟 端至於通文誣辱道臣無復顧籍身爲道民風習可駭 首倡院儒則令本道詳査覈得依律定罪宜當以此分 付何如雍正二年九月二十九日右承旨臣李重述次知 啓依允" ;
-                    seowon:reignMonarch "영조년" ;
+                    seowon:reignMonarch "영조" ;
                     seowon:reignYearLabel "영조즉위년 (1724년)" ;
                     seowon:sexagenaryYear "甲辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0060_010_0020" ;
@@ -31876,7 +31877,7 @@ seowon:doc_17241027 rdf:type owl:NamedIndividual ,
                     seowon:dateLabel "1724년(경종4/영조즉위, 甲辰) 10월27일" ;
                     seowon:gregorianDate "1724-10-27"^^xsd:date ;
                     seowon:originalText "曹 啓目粘連 啓下是白有亦觀此忠淸前監司■■■ 狀 啓則淸州菊溪書院李秀彦從享而延豊縣有李箕 洪影堂令該曹 稟旨分付亦爲白乎旀癸巳禁令後疊 設院宇相考則黃澗縣泠泉有文正公宋時烈書院而戊戌 營建未 賜額獨享是如爲白有臥乎所李箕洪之影堂旣 非書院則似不在 朝家禁令中不必擧論置之爲白乎旀 李秀彦之從享書院當初 筵臣旣已猥雜請撤則今不 可仍存亟令撤享爲白乎旀所謂冷泉書院之創建旣在 於癸巳禁令之後依受 敎撤毁事分付爲白乎旀其時監司 守令及首倡儒生令本道指名狀 聞以爲論罪之地何如 雍正二年十月二十七日左承旨臣李重述次知 啓當初因大 臣陳達只收 恩額事定奪而其後筵臣所達乃是宋奎濂 等四人則今皆撤毁有非定奪之意影堂旣非擧論則 撤享二字亦無定奪之中竝姑安徐申飭諸道俾不紛 紜爲良如敎" ;
-                    seowon:reignMonarch "영조년" ;
+                    seowon:reignMonarch "영조" ;
                     seowon:reignYearLabel "영조즉위년 (1724년)" ;
                     seowon:sexagenaryYear "甲辰" ;
                     seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0060_010_0030" ;
@@ -33399,6 +33400,8 @@ seowon:doc_17410822a rdf:type owl:NamedIndividual ,
 一倂撤額此與不稟擅建者有異亦宜在勿論之中
 矣 上曰然矣""" ;
                      seowon:reignMonarch "영조" ;
+                     seowon:reignYear 17 ;
+                     seowon:reignYearLabel "영조17년 (1741년)" ;
                      seowon:sexagenaryYear "辛酉" ;
                      seowon:translation "https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node?dataId=ITKC_BT_1487A_0060_070_0300" ;
                      rdfs:label "문건17410822a"@ko .
