@@ -88,6 +88,12 @@
 - 트리플 수: 25,197 → 25,198 (+1, 설명). Q001–Q008은 이름표를 쓰지 않으므로 결과가 바뀌지 않는다.
 - 사이트 그래프 데이터(`site/omeka-theme/asset/data/graphs/*.json`, `site/scripts/gen.py`)의 "양력" 표시는 사이트 반영 단계에서 같이 고친다.
 
+### 사이트: 청원도 화면의 원문 링크 고침
+
+- 청원도 그래프 화면 데이터(`site/omeka-theme/asset/data/graphs/*.json`, `people/*.json`, 506개 파일)의 출전 링크 1,196곳에서 주소 앞부분이 두 번 겹쳐 있었다("…itemId=BT#https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node…"). 그래서 링크를 누르면 고전종합DB가 빈 화면을 보였다. 겹친 부분을 지워 각 기사로 바로 가게 했다.
+- 원인은 화면 데이터를 만드는 `site/scripts/gen.py`가 이미 전체 주소인 값 앞에 주소를 한 번 더 붙인 것이다. 이제 정본의 `translationURL`을 그대로 쓰고, 번역문도 정본의 `translation`에서 가져온다.
+- 정본 데이터는 바뀌지 않는다. 문건 상세 페이지(Omeka)의 링크는 처음부터 정상이었다.
+
 ## 2026-12-20
 
 ### 인물 정보 보완 (P0330–P0339)

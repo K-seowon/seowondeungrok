@@ -40,7 +40,7 @@ for S,evs in sorted(evsOf.items()):
             for f in ap.get('follows',[]): edges.append((f,a,'뒤따르다'))
             for d in ap.get('isRecordedIn',[]):
                 dp=props(d)
-                add(d,'doc',meta=dict(날짜=(dp.get('dateLabel') or [''])[0],양력=(dp.get('gregorianDate') or [''])[0],원문=(dp.get('originalText') or [''])[0],번역문=TR.get(d,''),출전='https://db.itkc.or.kr/dir/item?itemId=BT#'+dp['translation'][0] if 'translation' in dp else ''))
+                add(d,'doc',meta=dict(날짜=(dp.get('dateLabel') or [''])[0],양력=(dp.get('gregorianDate') or [''])[0],원문=(dp.get('originalText') or [''])[0],번역문=(dp.get('translation') or [TR.get(d,'')])[0],출전=(dp.get('translationURL') or [''])[0]))
                 edges.append((d,a,'기록하다'))
             for p in ap.get('jointlyEnshrines',[]):
                 add(p,'person',meta=pmeta(p)); edges.append((a,p,'합향'))
