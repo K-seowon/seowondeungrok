@@ -15,8 +15,8 @@ button{font:inherit;cursor:pointer}
 .sd-nav ul{display:flex;gap:4px;margin:0;padding:0;list-style:none}
 .sd-nav a{display:block;color:#F6F2EA;text-decoration:none;padding:7px 12px;border-radius:999px;font-size:14px}
 .sd-nav a:hover,.sd-nav .active>a{background:rgba(246,242,234,.15)}
-.sd-search{margin-left:auto;display:flex;align-items:center;background:#F6F2EA;border-radius:999px;padding:2px 4px 2px 14px}
-.sd-search input{border:0;background:none;font:inherit;font-size:15px;width:min(260px,50vw);min-height:36px;color:var(--ink);outline:none}
+.sd-search{margin-left:auto;position:relative;display:flex;align-items:center;background:#F6F2EA;border-radius:999px;padding:2px 4px 2px 14px}
+.sd-search input{border:0;background:none;font:inherit;font-size:15px;width:min(340px,50vw);min-height:36px;color:var(--ink);outline:none}
 .sd-search button{border:0;background:var(--ink);color:#F6F2EA;width:34px;height:34px;border-radius:50%}
 
 /* 앱 화면(홈·그래프): 머리띠 아래를 꽉 채움 */
@@ -190,3 +190,44 @@ body.sd-app #user-bar~*{}
 .sd-home.on-wall .jk-inner .sd-stats dd{font-size:17px}
 @media(max-width:860px){.sd-home.on-wall{grid-template-columns:1fr}}
 
+
+/* 자연어 질문: 검색창 아래 목록과 오른쪽 결과 패널 (AskArchive 모듈) */
+.sd-drop{position:absolute;right:0;top:calc(100% + 8px);width:min(460px,92vw);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(30,25,15,.22);padding:8px;display:none;z-index:1200}
+.sd-drop.on{display:block}
+.sd-drop h4{margin:6px 10px 4px;font:500 12.5px "Noto Sans KR",sans-serif;color:var(--mute)}
+.sd-drop button{display:block;width:100%;text-align:left;border:0;background:none;padding:9px 10px;border-radius:8px;min-height:40px;color:var(--ink)}
+.sd-drop button:hover,.sd-drop button.act{background:#F1EBDF}
+.sd-drop small{display:block;color:var(--mute);font-size:12.5px}
+.sd-drop .sd-ask-opt b{color:var(--seal)}
+.sd-ask{position:fixed;top:0;right:0;bottom:0;width:min(620px,100%);background:var(--panel);border-left:1px solid var(--line);box-shadow:-14px 0 30px rgba(40,30,15,.18);transform:translateX(102%);visibility:hidden;transition:transform .35s cubic-bezier(.3,.7,.25,1),visibility 0s .35s;display:flex;flex-direction:column;z-index:1100}
+.sd-ask.on{transform:none;visibility:visible;transition:transform .35s cubic-bezier(.3,.7,.25,1)}
+.sd-ask-hd{display:flex;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid var(--line);background:#F8F2E2}
+.sd-ask-hd h2{margin:0;font-size:17px;flex:1}
+.sd-ask-hd h2 span{font:500 12px "Noto Sans KR",sans-serif;color:#fff;background:var(--seal);border-radius:4px;padding:2px 6px;margin-right:8px;vertical-align:2px}
+.sd-ask-hd button{border:0;background:none;font-size:24px;width:44px;height:44px;border-radius:50%;color:var(--ink)}
+.sd-ask-hd button:hover{background:#EEE6D4}
+.sd-ask-bd{flex:1;overflow:auto;padding:18px 20px 28px}
+.sd-ask-q{font:600 19px/1.4 "Noto Serif KR",serif;margin:0 0 14px;padding-left:12px;border-left:3px solid var(--seal)}
+.sd-ask-steps{list-style:none;margin:0 0 6px;padding:0}
+.sd-ask-steps li{padding:5px 0 5px 28px;position:relative;color:var(--mute);font-size:14.5px}
+.sd-ask-steps li::before{content:"";position:absolute;left:4px;top:11px;width:12px;height:12px;border-radius:50%;border:2px solid var(--line);box-sizing:border-box}
+.sd-ask-steps li.run{color:var(--ink)}
+.sd-ask-steps li.run::before{border-color:var(--seal);border-top-color:transparent;animation:sd-spin .8s linear infinite}
+.sd-ask-steps li.done::before{background:var(--seal);border-color:var(--seal)}
+@keyframes sd-spin{to{transform:rotate(360deg)}}
+.sd-ask-ans{font-size:16px;margin:4px 0 14px;white-space:pre-line}
+.sd-ask-err{color:var(--seal);margin:4px 0}
+.sd-ask-meta{font-size:13px;color:var(--mute);margin:0 0 8px}
+.sd-ask-tw{overflow:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+.sd-ask-tw table{border-collapse:collapse;width:100%;font-size:13.5px}
+.sd-ask-tw th{background:#F1EBDF;text-align:left;font-weight:500;padding:8px 10px;white-space:nowrap}
+.sd-ask-tw td{padding:7px 10px;border-top:1px solid #EEE8DC;vertical-align:top}
+.sd-ask-uri{color:var(--mute)}
+.sd-ask-more{margin-top:8px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;min-height:40px;font-size:13.5px;color:var(--ink)}
+.sd-ask-chips button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px;margin:6px 6px 0 0;font-size:13.5px;min-height:38px;text-align:left;color:var(--ink)}
+.sd-ask-sparql{margin-top:18px;border:1px solid var(--line);border-radius:8px;background:#FBF8F1}
+.sd-ask-sparql summary{padding:10px 14px;cursor:pointer;font-weight:500;min-height:44px;display:flex;align-items:center;gap:8px}
+.sd-ask-sparql summary small{color:var(--mute);font-weight:400}
+.sd-ask-sparql pre{margin:0;padding:12px 14px;border-top:1px solid var(--line);font:12.5px/1.5 ui-monospace,Consolas,monospace;overflow:auto;max-height:340px}
+.sd-ask-copy{margin:0 14px 12px;border:0;background:var(--ink);color:#F6F2EA;border-radius:999px;padding:7px 14px;min-height:36px;font-size:13px}
+@media(max-width:860px){.sd-search{margin-left:0;width:100%}.sd-search input{width:100%}.sd-drop{left:0;width:auto}}
