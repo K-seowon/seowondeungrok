@@ -5879,7 +5879,6 @@ seowon:P0130 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
              seowon:isPetitionedForEnshrinementBy seowon:RD106_Pet2 ,
                                                   seowon:RD120_Pet1 ,
-                                                  seowon:RD153_Pet1 ,
                                                   seowon:RD199_Pet1 ,
                                                   seowon:RD25_Pet1 ,
                                                   seowon:RD25_Pet1_Review1 ,
@@ -10438,8 +10437,7 @@ seowon:RD153_Pet1 rdf:type owl:NamedIndividual ,
                   seowon:partOfEvent seowon:RD153 ;
                   seowon:petitionsForEnshrinementOf seowon:P0045 ,
                                                     seowon:P0046 ,
-                                                    seowon:P0075 ,
-                                                    seowon:P0130 ;
+                                                    seowon:P0075 ;
                   rdfs:label "청액153_청원1"@ko .
 
 
