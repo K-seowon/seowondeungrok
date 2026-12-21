@@ -5772,6 +5772,7 @@ seowon:P0123 rdf:type owl:NamedIndividual ,
                       seowon:Person ;
              seowon:isPetitionedForEnshrinementBy seowon:FD32_Pet1 ,
                                                   seowon:RD16_Pet1 ,
+                                                  seowon:RD177_Pet1 ,
                                                   seowon:RD24_Pet1 ;
              seowon:birthYear 1545 ;
              seowon:deathYear 1598 ;
