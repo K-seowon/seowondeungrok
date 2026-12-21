@@ -14758,8 +14758,9 @@ seowon:RS1_Abl5 rdf:type owl:NamedIndividual ,
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#RS1_RD1
 seowon:RS1_RD1 rdf:type owl:NamedIndividual ,
                         seowon:Act ;
-               seowon:actType seowon:RS_RoyalDesignation ;
+               seowon:actType seowon:RoyalDesignationPetition ;
                seowon:follows seowon:RS1_Rst2 ;
+               seowon:hasPetitionResult seowon:Approved ;
                seowon:isRecordedIn seowon:doc_16781104 ;
                seowon:partOfEvent seowon:RS1 ;
                seowon:petitionsForEnshrinementOf seowon:P0001 ;
@@ -15210,11 +15211,6 @@ seowon:RS9_ExEn2 rdf:type owl:NamedIndividual ,
                  seowon:partOfEvent seowon:RS9 ;
                  seowon:petitionsForEnshrinementOf seowon:P0005 ;
                  rdfs:label "복설훼철9_출향1(보고1)"@ko .
-
-
-###  http://dh.aks.ac.kr/ontologies/seowondeungrok#RS_RoyalDesignation
-seowon:RS_RoyalDesignation rdf:type owl:NamedIndividual ;
-                           rdfs:label "청액"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#ReEnshrinementPetition
