@@ -73,8 +73,8 @@ document.addEventListener('DOMContentLoaded', function () {
 document.addEventListener('DOMContentLoaded', function () {
   var el = document.getElementById('sd-map');
   if (!el || !window.L) return;
-  var DO_FILL = { '함경도': '#d2c1a3', '평안도': '#dacaad', '황해도': '#e0d2b4', '강원도': '#d7c7aa',
-    '경기도': '#e6d9bd', '충청도': '#e3d4b8', '경상도': '#dcccb0', '전라도': '#eadcc1' };
+  var DO_FILL = { '함경도': '#cdb78e', '평안도': '#d5c098', '황해도': '#dbc7a0', '강원도': '#d2bd95',
+    '경기도': '#e2cfa8', '충청도': '#dfcaa3', '경상도': '#d7c29b', '전라도': '#e5d1ac' };
   var STRETCH = 1.2, K = 0.5 / (Math.PI * 6378137);
   var CRS_WIDE = L.extend({}, L.CRS.EPSG3857, { transformation: new L.Transformation(K * STRETCH, 0.5, -K, 0.5) });
   var map = L.map(el, { crs: CRS_WIDE, zoomSnap: 0.05, zoomDelta: 0.25, attributionControl: false, minZoom: 5.5, maxZoom: 11 });
