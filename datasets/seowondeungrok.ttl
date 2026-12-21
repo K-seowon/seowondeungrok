@@ -4455,7 +4455,7 @@ seowon:Foundation rdf:type owl:NamedIndividual ;
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#FoundationPetition
 seowon:FoundationPetition rdf:type owl:NamedIndividual ;
-                          rdfs:label "청건청원"@ko .
+                          rdfs:label "건립청원"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#P0001
@@ -16510,7 +16510,7 @@ seowon:RoyalDesignation rdf:type owl:NamedIndividual ;
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#RoyalDesignationPetition
 seowon:RoyalDesignationPetition rdf:type owl:NamedIndividual ;
-                                rdfs:label "청액청원"@ko .
+                                rdfs:label "사액청원"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#S001

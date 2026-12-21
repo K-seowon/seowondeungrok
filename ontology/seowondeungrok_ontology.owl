@@ -164,7 +164,7 @@
   </rdf:Description>
   <rdf:Description rdf:about="http://dh.aks.ac.kr/ontologies/seowondeungrok#FoundationPetition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label xml:lang="ko">청건청원</rdfs:label>
+    <rdfs:label xml:lang="ko">건립청원</rdfs:label>
   </rdf:Description>
   <rdf:Description rdf:about="http://dh.aks.ac.kr/ontologies/seowondeungrok#originalText">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
@@ -194,7 +194,7 @@
   </rdf:Description>
   <rdf:Description rdf:about="http://dh.aks.ac.kr/ontologies/seowondeungrok#RoyalDesignationPetition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdfs:label xml:lang="ko">청액청원</rdfs:label>
+    <rdfs:label xml:lang="ko">사액청원</rdfs:label>
   </rdf:Description>
   <rdf:Description rdf:about="http://dh.aks.ac.kr/ontologies/seowondeungrok#Seowon">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>

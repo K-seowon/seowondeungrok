@@ -88,6 +88,14 @@
 - 트리플 수: 25,197 → 25,198 (+1, 설명). Q001–Q008은 이름표를 쓰지 않으므로 결과가 바뀌지 않는다.
 - 사이트 그래프 데이터(`site/omeka-theme/asset/data/graphs/*.json`, `site/scripts/gen.py`)의 "양력" 표시는 사이트 반영 단계에서 같이 고친다.
 
+### 청원 유형 이름: 청건청원 → 건립청원, 청액청원 → 사액청원
+
+- 행위유형 분류값 두 개의 이름표(`rdfs:label`)를 바꿨다. `seowon:FoundationPetition` "청건청원" → "건립청원", `seowon:RoyalDesignationPetition` "청액청원" → "사액청원". "추향청원"(`AdditionalEnshrinementPetition`)은 그대로다. 아이디(URI)는 바꾸지 않았다.
+- 같은 이름이 들어 있는 `nodes.csv` 2행, `links.csv`·`links_all.csv` 각 314행(건립 51, 사액 263)도 함께 고쳤다. 온톨로지(`ontology/seowondeungrok_ontology.owl`)도 같다.
+- 트리플 수는 그대로(25,198).
+- 질의 결과: Q008의 "청원유형" 열에 나오는 글자가 "청액청원" → "사액청원"으로 바뀐다(13행). 행 수와 다른 열은 같다. 나머지 Q001–Q007은 바뀌지 않는다. 학위논문 당시 결과 파일(`analysis/results/`)은 손대지 않았다.
+- 사건 유형 이름표 "청건"(`Foundation`)·"청액"(`RoyalDesignation`)과 사건·행위 이름(예: "청액153_청원1")의 "청건/청액"은 이번에 바꾸지 않았다.
+
 ### 사이트: 청원도 화면의 원문 링크 고침
 
 - 청원도 그래프 화면 데이터(`site/omeka-theme/asset/data/graphs/*.json`, `people/*.json`, 506개 파일)의 출전 링크 1,196곳에서 주소 앞부분이 두 번 겹쳐 있었다("…itemId=BT#https://db.itkc.or.kr/dir/item?itemId=BT#/dir/node…"). 그래서 링크를 누르면 고전종합DB가 빈 화면을 보였다. 겹친 부분을 지워 각 기사로 바로 가게 했다.
