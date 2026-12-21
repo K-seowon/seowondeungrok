@@ -197,6 +197,13 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label xml:lang="ko">행위</rdfs:label>
   </rdf:Description>
+  <rdf:Description rdf:about="http://dh.aks.ac.kr/ontologies/seowondeungrok#actDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://dh.aks.ac.kr/ontologies/seowondeungrok#Act"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:comment xml:lang="ko">행위가 기록된 문건의 날짜(gregorianDate)를 옮긴 값. 문건이 둘 이상이면 이른 날짜. 문건 날짜와 같이 음력 월일을 그대로 적는다.</rdfs:comment>
+    <rdfs:label xml:lang="ko">행위날짜</rdfs:label>
+  </rdf:Description>
   <rdf:Description rdf:about="http://dh.aks.ac.kr/ontologies/seowondeungrok#gregorianDate">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
