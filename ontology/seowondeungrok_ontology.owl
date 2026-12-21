@@ -220,7 +220,8 @@
   <rdf:Description rdf:about="http://dh.aks.ac.kr/ontologies/seowondeungrok#gregorianDate">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
-    <rdfs:label xml:lang="ko">양력</rdfs:label>
+    <rdfs:comment xml:lang="ko">문건의 날짜. 이름은 gregorianDate이지만 값은 음력 월일을 그대로 적은 것이다(양력 환산값 아님).</rdfs:comment>
+    <rdfs:label xml:lang="ko">날짜(음력)</rdfs:label>
   </rdf:Description>
   <rdf:Description rdf:about="http://dh.aks.ac.kr/ontologies/seowondeungrok#hasRegion">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>

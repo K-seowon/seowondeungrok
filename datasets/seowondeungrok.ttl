@@ -208,7 +208,8 @@ seowon:externalURL rdf:type owl:DatatypeProperty ;
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#gregorianDate
 seowon:gregorianDate rdf:type owl:DatatypeProperty ;
                      rdfs:range xsd:date ;
-                     rdfs:label "양력"@ko .
+                     rdfs:comment "문건의 날짜. 이름은 gregorianDate이지만 값은 음력 월일을 그대로 적은 것이다(양력 환산값 아님)."@ko ;
+                     rdfs:label "날짜(음력)"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#hanjaName
