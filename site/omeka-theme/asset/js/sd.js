@@ -140,7 +140,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var tr = function (r) { return '<tr>' + cols.map(function (v) { return '<td>' + cell(r[v], links) + '</td>'; }).join('') + '</tr>'; };
     var h = '<p class="sd-ask-ans">' + esc(d.answer) + '</p>';
     if (d.status === 'ok' && rows.length) {
-      h += '<p class="sd-ask-meta">결과 ' + rows.length + '행' + (rows.length >= 50 ? ' (최대 50행까지 보여 줍니다)' : '') + '</p>'
+      h += '<p class="sd-ask-meta">결과 ' + (d.total || rows.length) + '행</p>'
         + '<div class="sd-ask-tw"><table><thead><tr>' + cols.map(function (v) { return '<th>' + esc(v) + '</th>'; }).join('') + '</tr></thead><tbody>' + rows.slice(0, N).map(tr).join('') + '</tbody></table></div>'
         + (rows.length > N ? '<button type="button" class="sd-ask-more">' + rows.length + '행 모두 보기</button>' : '');
     } else {
