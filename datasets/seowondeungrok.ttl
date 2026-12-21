@@ -8967,7 +8967,7 @@ seowon:PL21 rdf:type owl:NamedIndividual ,
             seowon:eventGroup seowon:Policy ;
             seowon:eventType seowon:Policy ;
             seowon:hasAction seowon:PL21_Exec1 ;
-            rdfs:label "정책21" .
+            rdfs:label "정책21"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#PL21_Exec1
@@ -17626,7 +17626,7 @@ seowon:S211 rdf:type owl:NamedIndividual ,
             seowon:hasRegion seowon:R006 ;
             seowon:externalURL "https://encykorea.aks.ac.kr/Article/E0056608" ;
             seowon:locationLabel "충청남도 부여군 홍산면" ;
-            rdfs:label "청일서원 (淸逸書院)" .
+            rdfs:label "청일서원 (淸逸書院)"@ko .
 
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#S212
