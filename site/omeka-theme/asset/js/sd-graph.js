@@ -4,6 +4,19 @@ const ROOT=document.getElementById('sd-graph');
 if(!ROOT.dataset.people)ROOT.dataset.people=ROOT.dataset.graphs.replace(/graphs\/$/,'people/');
 if(!ROOT.dataset.seowonUrl)ROOT.dataset.seowonUrl=location.pathname;
 const DATA={};
+// 서원2026에도 있는 서원은 서원마실 관계그래프와 같은 그림(사진 또는 서원 아이콘)으로 보여 줌
+let SWI={};
+let PSI={};
+/* 아이콘 그림의 가로세로 비율(서원마실처럼 원 안 65% 상자에 비율 지켜 넣기) */
+const AR={};
+function ar(u){if(!u)return 1;if(AR[u]==null){AR[u]=1;const im=new Image();im.onload=()=>{if(im.naturalWidth&&im.naturalHeight){AR[u]=im.naturalWidth/im.naturalHeight;try{if(cy&&!cy.destroyed())cy.style().update()}catch(e){}}};im.src=u}return AR[u]}
+const icW=ele=>ele.data('size')*.65*Math.min(1,ar(ele.data('icon')))+'px',icH=ele=>ele.data('size')*.65*Math.min(1,1/ar(ele.data('icon')))+'px';
+const SWIP=Promise.all([
+  fetch(ROOT.dataset.graphs.replace(/graphs\/$/,'sw2026-seowon-icons.json'),{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(j=>{SWI=j}).catch(()=>{}),
+  fetch(ROOT.dataset.graphs.replace(/graphs\/$/,'sw2026-person-icons.json'),{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(j=>{PSI=j}).catch(()=>{})]);
+const psIcon=id=>PSI[id]||icon('person','#5B4636');
+const swIcon=id=>SWI[id]?SWI[id][0]:icon('seowon','#1D2A30');
+const swPhoto=id=>SWI[id]&&SWI[id][1]?1:0;
 let MAP=null;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const AT={
@@ -104,18 +117,19 @@ function model(S){
   const rings=[[0,7,swP.length<=3?190:260],[7,18,380]];
   rings.forEach(([s,e,r])=>{const g=swP.slice(s,e),n=g.length;g.forEach((p,k)=>{const ang=(n===1?90:30+k*120/(n-1))*Math.PI/180;pos[p]={x:Math.cos(ang)*r,y:Math.sin(ang)*r}})});
   /* 요청이 많으면 여러 줄로 꺾어 놓는다 */
+  /* 요청이 많으면 지그재그로 꺾어(다음 줄은 반대 방향) 되돌아오는 긴 선이 없게 */
   const x0=swP.length>7?480:swP.length>3?380:300,ROW=1650;
-  let x=x0,y=0,deep=0,inRow=0;
+  let x=x0,y=0,deep=0,inRow=0,dir=1;
   shown.forEach(a=>{
     const ps=[...a.show.map(o=>o.p),...a.joint].filter(p=>!(p in pos));
     const c=Math.min(5,Math.max(1,ps.length));
     const w=Math.max(210,c*94+30);
-    if(inRow&&x+w>x0+ROW){x=x0;y+=Math.max(300,deep+220);deep=0;inRow=0}
-    const ax=x+w/2;
+    if(inRow&&(dir>0?x+w>x0+ROW:x-w<x0)){y+=Math.max(300,deep+220);deep=0;inRow=0;dir=-dir;x=dir>0?x0:x0+ROW}
+    const ax=x+dir*w/2;
     pos[a.id]={x:ax,y};
     ps.forEach((p,k)=>{pos[p]={x:ax+((k%c)-(c-1)/2)*94,y:y+180+Math.floor(k/c)*104}});
     if(ps.length)deep=Math.max(deep,180+Math.floor((ps.length-1)/c)*104+60);
-    x+=w+60;inRow++;
+    x+=dir*(w+60);inRow++;
   });
   return {S,N,acts:shown,all:acts,found,swP,pos};
 }
@@ -123,7 +137,7 @@ function model(S){
 function render(S){
   G=model(S);
   const els=[],sw=G.N[S];
-  els.push({group:'nodes',data:{id:S,type:'seowon',label:sw.label.replace(/\s*\(/,'\n('),ring:'#1D2A30',icon:icon('seowon','#1D2A30'),seal:BLANK,size:104},position:G.pos[S]});
+  els.push({group:'nodes',data:{id:S,type:'seowon',label:sw.label.replace(/\s*\(/,'\n('),ring:'#1D2A30',icon:swIcon(S),photo:swPhoto(S),seal:BLANK,size:104},position:G.pos[S]});
   G.acts.forEach(a=>{
     const [t,c,k]=AT[a.atype]||[a.atype,'#6B6458','found'];
     els.push({group:'nodes',data:{id:a.id,type:'act',label:`${t}\n${dot(a.date)}`,ring:c,icon:icon(k,c),seal:RS[a.result]?seal(a.result):BLANK,size:72},position:G.pos[a.id]});
@@ -132,7 +146,7 @@ function render(S){
   [...G.swP,...G.acts.flatMap(a=>[...a.show.map(o=>o.p),...a.joint])].forEach(p=>{
     if(seen.has(p))return;seen.add(p);
     const n=G.N[p];
-    els.push({group:'nodes',data:{id:p,type:'person',label:short(n.label).replace(/\(/,'\n('),ring:'#A07D5A',icon:icon('person','#5B4636'),seal:BLANK,size:50},position:G.pos[p]});
+    els.push({group:'nodes',data:{id:p,type:'person',label:short(n.label).replace(/\(/,'\n('),ring:'#A07D5A',icon:psIcon(p),seal:BLANK,size:50},position:G.pos[p]});
   });
   G.acts.forEach((a,i)=>{
     const prev=i?G.acts[i-1]:null;
@@ -152,8 +166,8 @@ function build(els){
   if(cy)cy.destroy();
   cy=cytoscape({container:document.getElementById('cy'),elements:els,layout:{name:'preset'},minZoom:.2,maxZoom:2.5,wheelSensitivity:.25,
     style:[
-      {selector:'node',style:{'shape':'ellipse','width':'data(size)','height':'data(size)','background-color':'#fff','background-image':'data(icon)','background-fit':'contain','background-width':'64%','background-height':'64%','border-width':3,'border-color':'data(ring)','label':'data(label)','font-family':'Noto Sans KR, sans-serif','font-size':12,'color':'#1D2A30','text-valign':'bottom','text-margin-y':7,'text-wrap':'wrap','text-max-width':130,'text-background-color':'#F4F0E6','text-background-opacity':.85,'text-background-padding':2,'min-zoomed-font-size':6,'line-height':1.25}},
-      {selector:'node[type="seowon"]',style:{'font-size':17,'font-weight':700,'border-width':4,'font-family':'Noto Serif KR, serif','background-image':ele=>[ele.data('icon'),ele.data('seal')],'background-fit':['contain','contain'],'background-width':['64%','40px'],'background-height':['64%','40px'],'background-position-x':['50%','62px'],'background-position-y':['50%','60px'],'background-clip':['node','none'],'background-image-containment':['inside','over'],'bounds-expansion':40,'text-valign':'top','text-margin-y':-10}},
+      {selector:'node',style:{'background-image-crossorigin':'null','shape':'ellipse','width':'data(size)','height':'data(size)','background-color':'#fff','background-image':'data(icon)','background-fit':'contain','background-width':'64%','background-height':'64%','border-width':3,'border-color':'data(ring)','label':'data(label)','font-family':'Noto Sans KR, sans-serif','font-size':12,'color':'#1D2A30','text-valign':'bottom','text-margin-y':7,'text-wrap':'wrap','text-max-width':130,'text-background-color':'#F4F0E6','text-background-opacity':.85,'text-background-padding':2,'min-zoomed-font-size':6,'line-height':1.25}},
+      {selector:'node[type="seowon"]',style:{'font-size':17,'font-weight':700,'border-width':4,'font-family':'Noto Serif KR, serif','background-image':ele=>[ele.data('icon'),ele.data('seal')],'background-image-crossorigin':['null','null'],'background-fit':ele=>[ele.data('photo')?'cover':'contain','contain'],'background-width':ele=>[ele.data('photo')?'100%':'64%','40px'],'background-height':ele=>[ele.data('photo')?'100%':'64%','40px'],'background-position-x':['50%','62px'],'background-position-y':['50%','60px'],'background-clip':['node','none'],'background-image-containment':['inside','over'],'bounds-expansion':40,'text-valign':'top','text-margin-y':-10}},
       {selector:'node[type="act"]',style:{'background-image':ele=>[ele.data('icon'),ele.data('seal')],'background-fit':['contain','contain'],'background-width':['62%','40px'],'background-height':['62%','40px'],'background-position-x':['50%','50px'],'background-position-y':['50%','32px'],'background-clip':['node','none'],'background-image-containment':['inside','over'],'bounds-expansion':40,'font-size':13.5,'font-weight':700,'text-margin-y':12}},
       {selector:'node[type="person"]',style:{'font-size':13,'border-width':2.5,'min-zoomed-font-size':0}},
       {selector:'node[type="center"]',style:{'font-size':18,'font-weight':700,'font-family':'Noto Serif KR, serif','border-width':4,'text-valign':'top','text-margin-y':-10}},
@@ -168,6 +182,17 @@ function build(els){
       {selector:'edge[kind="peti"][res="Approved"]',style:{'text-background-color':'#2E7D4F'}},
       {selector:'edge[kind="peti"][res="Rejected"]',style:{'text-background-color':'#B3261E'}},
       {selector:'edge[kind="peti"][res="Deferred"]',style:{'text-background-color':'#E0A800','color':'#1D2A30'}},
+      /* 서원마실 관계그래프와 같은 모양: 연한 바탕의 둥근 노드, 종류별 얇은 테두리, 이름은 아래(흰 테두리 글씨), 가는 곡선과 작은 화살표 */
+      {selector:'node',style:{'background-color':'#fffdf7','border-width':2,'color':'#2f2a24','text-background-opacity':0,'text-outline-color':'#fffcf3','text-outline-width':3,'text-valign':'bottom','text-margin-y':7}},
+      {selector:'node[type="seowon"]',style:{'border-color':'#a8322d','border-width':2.4}},
+      {selector:'node[type="person"],node[type="center"]',style:{'border-color':'#3b3a36','border-width':1.8}},
+      {selector:'node[type="act"]',style:{'border-width':2}},
+      {selector:'node[type="seowon"]',style:{'background-fit':ele=>[ele.data('photo')?'cover':'none','none'],'background-width':ele=>[ele.data('photo')?'100%':icW(ele),ele.data('size')*.4+'px'],'background-height':ele=>[ele.data('photo')?'100%':icH(ele),ele.data('size')*.4+'px'],'background-position-x':ele=>['50%',ele.data('size')*.6+'px'],'background-position-y':ele=>['50%',ele.data('size')*.58+'px']}},
+      {selector:'node[type="act"]',style:{'background-fit':['none','none'],'background-width':ele=>['62%',ele.data('size')*.55+'px'],'background-height':ele=>['62%',ele.data('size')*.55+'px'],'background-position-x':ele=>['50%',ele.data('size')*.7+'px'],'background-position-y':ele=>['50%',ele.data('size')*.45+'px'],'text-margin-y':5}},
+      {selector:'node[type="person"]',style:{'text-margin-y':6}},
+      /* 그림은 원 지름의 65% 크기로 가운데에(서원마실과 같음). 사진만 원을 꽉 채움 */
+      {selector:'node[type="person"],node[type="center"]',style:{'background-fit':'none','background-width':icW,'background-height':icH}},
+      {selector:'node.focus',style:{'border-color':'#b5352b','border-width':4,'underlay-color':'#b5352b','underlay-opacity':.1,'underlay-padding':8,'underlay-shape':'ellipse','text-margin-y':10,'font-weight':700}},
       {selector:'.hid',style:{'display':'none'}},
       {selector:'.fade',style:{'opacity':.14}},
       {selector:'node:selected',style:{'overlay-color':'#B0362A','overlay-opacity':.14,'overlay-padding':7,'overlay-shape':'ellipse'}}
@@ -175,11 +200,12 @@ function build(els){
   window._cy=cy;
   cy.on('tap','node',ev=>openDetail(ev.target.id()));
   cy.on('tap',ev=>{if(ev.target===cy)closeDetail()});
-  cy.on('mouseover','node',ev=>{cy.elements().not(ev.target.closedNeighborhood()).addClass('fade')});
-  cy.on('mouseout','node',()=>cy.elements().removeClass('fade'));
-  cy.container().onmouseleave=()=>cy.elements().removeClass('fade');
+  cy.on('mouseover','node',ev=>{cy.elements().not(ev.target.closedNeighborhood()).addClass('fade');ev.target.connectedEdges().addClass('hl')});
+  cy.on('mouseout','node',()=>{cy.elements().removeClass('fade');cy.edges().removeClass('hl')});
+  cy.container().onmouseleave=()=>{cy.elements().removeClass('fade');cy.edges().removeClass('hl')};
+  cy.getElementById(G.mode==='person'?G.C:G.S).addClass('focus');
   applyPeople();head();
-  requestAnimationFrame(fit);
+  requestAnimationFrame(()=>fit());
   physics();
 }
 /* 살짝 움직이는 그래프: 각 노드는 제자리(앵커)로 당겨지고, 연결선은 용수철처럼 이웃을 끌며, 가까운 노드는 서로 밀어낸다.
@@ -190,7 +216,10 @@ function physics(){
   const still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   const ns=cy.nodes().map(n=>{const p=n.position();return {n,ax:p.x,ay:p.y,vx:0,vy:0}});
   const by={};ns.forEach(o=>by[o.n.id()]=o);
-  const es=cy.edges().map(e=>{const a=by[e.source().id()],b=by[e.target().id()];return {a,b,len:Math.hypot(a.ax-b.ax,a.ay-b.ay)}});
+  const es=cy.edges().map(e=>{const a=by[e.source().id()],b=by[e.target().id()];return {e,a,b,len:Math.hypot(a.ax-b.ax,a.ay-b.ay)}});
+  /* 선마다 휘는 방향과 정도를 다르게 */
+  const bend=()=>{};
+  bend();
   if(!still)ns.forEach(o=>{if(o.n.data('type')!==(G.mode==='person'?'center':'seowon')){const p=o.n.position();o.n.position({x:p.x+(Math.random()-.5)*36,y:p.y+(Math.random()-.5)*36})}});
   let quiet=0;
   function tick(){
@@ -201,8 +230,10 @@ function physics(){
     for(let i=0;i<vis.length;i++)for(let j=i+1;j<vis.length;j++){const a=vis[i],b=vis[j],pa=a.n.position(),pb=b.n.position(),dx=pb.x-pa.x,dy=pb.y-pa.y,d2=dx*dx+dy*dy;if(d2>12000||d2<1)continue;const d=Math.sqrt(d2),f=(110-d)*.02;a.fx-=f*dx/d;a.fy-=f*dy/d;b.fx+=f*dx/d;b.fy+=f*dy/d}
     let mv=0;
     cy.batch(()=>vis.forEach(o=>{if(o.n.grabbed()||o.n.data('type')===(G.mode==='person'?'center':'seowon')){o.vx=o.vy=0;return}o.vx=(o.vx+o.fx)*.86;o.vy=(o.vy+o.fy)*.86;mv=Math.max(mv,Math.abs(o.vx)+Math.abs(o.vy));const p=o.n.position();o.n.position({x:p.x+o.vx,y:p.y+o.vy})}));
+    bend();
     quiet=mv<.02?quiet+1:0;
-    phys.raf=quiet>30?0:requestAnimationFrame(tick);
+    if(quiet>30){phys.raf=0;keepInView();return}
+    phys.raf=requestAnimationFrame(tick);
   }
   phys={raf:0,wake(){if(!phys.raf){quiet=0;phys.raf=requestAnimationFrame(tick)}}};
   cy.on('grab drag',()=>phys.wake());
@@ -228,21 +259,23 @@ function personModel(d){
   sws.forEach(s=>{const as=bySw[s.id]||[];s.acts=as.sort((x,y)=>(x.date||'').localeCompare(y.date||''));
     s.ok=s.exist||as.some(a=>a.result==='Approved'||a.role==='joint')});
   /* 배치: 인물 가운데, 서원은 둘레, 요청은 서원 바깥쪽으로 날짜순 */
-  const pos={},n=sws.length,R=Math.max(240,n*50);
+  /* 화면 가로세로 비율에 맞춘 타원으로 펼쳐 넓은 화면을 고루 씀 */
+  const box=document.getElementById('cy'),asp=Math.max(.8,Math.min(2.2,(box.clientWidth||800)/((box.clientHeight||600)-120||480)));
+  const pos={},n=sws.length,two=n>8,R=Math.max(240,n*(two?62:110)/(Math.PI*(1+asp)));
   pos[C.id]={x:0,y:0};
   sws.forEach((s,i)=>{
-    const ang=(-90+i*360/Math.max(n,1))*Math.PI/180,cx=Math.cos(ang),cy=Math.sin(ang);
-    pos[s.id]={x:cx*R,y:cy*R};
-    s.acts.forEach((a,k)=>{pos[a.id]={x:cx*(R+150*(k+1)),y:cy*(R+150*(k+1))}});
+    const ang=(-90+i*360/Math.max(n,1))*Math.PI/180,cx=Math.cos(ang)*asp,cy=Math.sin(ang),L=Math.hypot(cx,cy)||1,Ri=two&&i%2?R*1.45:R;
+    pos[s.id]={x:cx*Ri,y:cy*Ri};
+    s.acts.forEach((a,k)=>{const d=150*(k+1);pos[a.id]={x:cx*Ri+cx/L*d,y:cy*Ri+cy/L*d}});
   });
   return {mode:'person',C:C.id,N,sws,pos,all:sws.flatMap(s=>s.acts)};
 }
 function renderPerson(d){
   G=personModel(d);
   const els=[],C=G.N[G.C];
-  els.push({group:'nodes',data:{id:C.id,type:'center',label:short(C.label).replace(/\(/,'\n('),ring:'#5B4636',icon:icon('person','#5B4636'),seal:BLANK,size:96},position:G.pos[C.id]});
+  els.push({group:'nodes',data:{id:C.id,type:'center',label:short(C.label).replace(/\(/,'\n('),ring:'#5B4636',icon:psIcon(C.id),seal:BLANK,size:96},position:G.pos[C.id]});
   G.sws.forEach((s,i)=>{
-    els.push({group:'nodes',data:{id:s.id,type:'seowon',label:s.label.replace(/\s*\(/,'\n('),ring:'#1D2A30',icon:icon('seowon','#1D2A30'),seal:BLANK,size:80},position:G.pos[s.id]});
+    els.push({group:'nodes',data:{id:s.id,type:'seowon',label:s.label.replace(/\s*\(/,'\n('),ring:'#1D2A30',icon:swIcon(s.id),photo:swPhoto(s.id),seal:BLANK,size:80},position:G.pos[s.id]});
     els.push({group:'edges',data:{id:'c'+i,source:C.id,target:s.id,label:s.ok?'제향':'',kind:s.ok?'enshrine':'ask',cpd:(i%2?1:-1)*20}});
     s.acts.forEach((a,k)=>{
       const [t,c,ic]=AT[a.atype]||[a.atype,'#6B6458','found'];
@@ -256,13 +289,19 @@ function renderPerson(d){
   build(els);
 }
 function applyPeople(){if(cy)cy.nodes('[type="person"]').toggleClass('hid',!showPeople)}
-function fit(){
-  const left=detail.classList.contains('open')?detail.offsetWidth:0,pad=60;
+function fit(anim){
+  const left=detail.classList.contains('open')?detail.offsetWidth:0,pad=Math.round(Math.min(60,Math.max(14,cy.width()*.035)));
   const els=cy.nodes(':visible'),bb=els.boundingBox();
   const W=cy.width()-left-2*pad,H=cy.height()-2*pad-90;
   const z=Math.max(.25,Math.min(1.4,W/bb.w,H/bb.h));
-  cy.zoom(z);
-  cy.pan({x:left+pad+(W-bb.w*z)/2-bb.x1*z,y:pad+40+(H-bb.h*z)/2-bb.y1*z});
+  const pan={x:left+pad+(W-bb.w*z)/2-bb.x1*z,y:pad+40+(H-bb.h*z)/2-bb.y1*z};
+  if(anim){cy.stop();cy.animate({zoom:z,pan},{duration:450,easing:'ease-out'})}else{cy.zoom(z);cy.pan(pan)}
+}
+/* 그래프 일부가 화면 밖으로 나가면 화면 안으로 다시 맞춤 */
+function keepInView(){
+  if(!cy||cy.destroyed())return;
+  const left=detail.classList.contains('open')?detail.offsetWidth:0,bb=cy.nodes(':visible').renderedBoundingBox();
+  if(bb.x1<left+4||bb.y1<4||bb.x2>cy.width()-4||bb.y2>cy.height()-80)fit(true);
 }
 function head(){
   if(G.mode==='person'){
@@ -451,11 +490,11 @@ function openDetail(id){
   detail.dataset.cur=id;
   let h='';
   if(G.mode==='person'&&n.type==='center'){
-    h=`<div class="kind">인물</div><h3><img src="${icon('person','#5B4636')}" alt="">${esc(short(n.label))}</h3>`;
+    h=`<div class="kind">인물</div><h3><img src="${psIcon(id)}" alt="">${esc(short(n.label))}</h3>`;
     h+=`<table>${row('한자명',esc(m.한자))}${row('생몰년',esc(m.생몰))}${row('백과사전',link(m.백과,'한국민족문화대백과사전'))}</table>`;
     h+=`<h4>제향을 청한 서원</h4><ul>${G.sws.map(s=>`<li>${go(s.id,s.label)}<span class="src">${s.ok?'제향':'청원만'}</span></li>`).join('')}</ul>`;
   }else if(G.mode==='person'&&n.type==='seowon'){
-    h=`<div class="kind">서원</div><h3><img src="${icon('seowon','#1D2A30')}" alt="">${esc(n.label)}</h3>`;
+    h=`<div class="kind">서원</div><h3><img src="${swIcon(id)}" alt=""${swPhoto(id)?' style="border-radius:50%;object-fit:cover"':''}>${esc(n.label)}</h3>`;
     h+=`<table>${row('소재지역',esc([m.소재지,m.지역&&`(${m.지역})`].filter(Boolean).join(' ')))}${row('백과사전',link(m.백과,'한국민족문화대백과사전'))}</table>`;
     h+=mapSVG(m,n.label);
     h+=`<p><a class="more" href="${esc(seowonURL(id))}">이 서원의 청원 이야기 보기 →</a></p>`;
@@ -468,7 +507,7 @@ function openDetail(id){
     h+=`<table>${row('날짜',esc(dot(n.date)))}</table>`;
     h+=docsHTML(n);
   }else if(n.type==='seowon'){
-    h=`<div class="kind">서원</div><h3><img src="${icon('seowon','#1D2A30')}" alt="">${esc(n.label)}</h3>`;
+    h=`<div class="kind">서원</div><h3><img src="${swIcon(id)}" alt=""${swPhoto(id)?' style="border-radius:50%;object-fit:cover"':''}>${esc(n.label)}</h3>`;
     h+=`<table>${row('소재지역',esc([m.소재지,m.지역&&`(${m.지역})`].filter(Boolean).join(' ')))}${row('백과사전',link(m.백과,'한국민족문화대백과사전'))}</table>`;
     h+=mapSVG(m,n.label);
     h+=`<h4>청원 이야기</h4><ul>${G.all.map(a=>`<li>${go(a.id,actName(a))}${sealImg(a.result)}</li>`).join('')}</ul>`;
@@ -478,7 +517,7 @@ function openDetail(id){
     h+=`<table>${row('날짜',esc(dot(n.date)))}</table>`;
     h+=docsHTML(n);
   }else if(n.type==='person'){
-    h=`<div class="kind">인물</div><h3><img src="${icon('person','#5B4636')}" alt="">${esc(short(n.label))}</h3>`;
+    h=`<div class="kind">인물</div><h3><img src="${psIcon(id)}" alt="">${esc(short(n.label))}</h3>`;
     h+=`<table>${row('한자명',esc(m.한자))}${row('생몰년',esc(m.생몰))}${row('백과사전',link(m.백과,'한국민족문화대백과사전'))}</table>`;
     h+=`<p><a class="more" href="${esc(personURL(id))}">이 인물의 청원 그래프 보기 →</a></p>`;
   }
@@ -512,7 +551,7 @@ const msg=document.getElementById('sd-msg');
 if(ROOT.dataset.mode==='person'||/^P\d{4}$/.test(S)){
   bp.hidden=true;
   if(!/^P\d{4}$/.test(S)){msg.hidden=false;msg.textContent='서원 그래프에서 인물을 누른 뒤 「이 인물의 청원 그래프 보기」를 고르세요.';}
-  else Promise.all([fetch(ROOT.dataset.people+S+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),fetch(ROOT.dataset.geo,{cache:'no-cache'}).then(r=>r.json())])
+  else Promise.all([fetch(ROOT.dataset.people+S+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),fetch(ROOT.dataset.geo,{cache:'no-cache'}).then(r=>r.json()),SWIP])
     .then(([d,geo])=>{MAP=geo;document.title=short(d.person.label)+' · '+document.title;renderPerson(d);
       const b=document.createElement('button');b.id='bMap';b.type='button';b.setAttribute('aria-pressed','false');b.textContent='지도로 보기';
       document.querySelector('#sd-graph .tools').prepend(b);b.onclick=()=>setView(VIEW==='map'?'graph':'map');
@@ -520,7 +559,7 @@ if(ROOT.dataset.mode==='person'||/^P\d{4}$/.test(S)){
     .catch(()=>{msg.hidden=false;msg.textContent='이 인물의 청원 기록을 불러오지 못했습니다.';});
 }
 else if(!/^S\d{3}$/.test(S)){msg.hidden=false;msg.textContent='위쪽 검색창이나 홈 지도에서 서원을 고르세요.';}
-else Promise.all([fetch(ROOT.dataset.graphs+S+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),fetch(ROOT.dataset.geo,{cache:'no-cache'}).then(r=>r.json())])
+else Promise.all([fetch(ROOT.dataset.graphs+S+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),fetch(ROOT.dataset.geo,{cache:'no-cache'}).then(r=>r.json()),SWIP])
   .then(([g,geo])=>{
     MAP=geo;
     g.nodes.forEach(n=>{if(n.type==='seowon'&&n.name)n.label=n.name});
