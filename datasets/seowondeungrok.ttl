@@ -82,8 +82,11 @@ seowon:hasPetitionItem rdf:type owl:ObjectProperty ;
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#hasPetitionResult
 seowon:hasPetitionResult rdf:type owl:ObjectProperty ;
-                         rdfs:domain seowon:Act ,
-                                     seowon:PetitionItem ;
+                         rdfs:domain [ rdf:type owl:Class ;
+                                       owl:unionOf ( seowon:Act
+                                                     seowon:PetitionItem
+                                                   )
+                                     ] ;
                          rdfs:range seowon:Result ;
                          rdfs:comment "청원 행위 또는 청원대상항목에 대한 허가·불허 등의 청원 결과를 나타내는 관계 속성"@ko ;
                          rdfs:label "청원결과"@ko .
@@ -146,8 +149,11 @@ seowon:jointlyEnshrines rdf:type owl:ObjectProperty ;
 
 ###  http://dh.aks.ac.kr/ontologies/seowondeungrok#petitionsForEnshrinementOf
 seowon:petitionsForEnshrinementOf rdf:type owl:ObjectProperty ;
-                                  rdfs:domain seowon:Act ,
-                                              seowon:PetitionItem ;
+                                  rdfs:domain [ rdf:type owl:Class ;
+                                                owl:unionOf ( seowon:Act
+                                                              seowon:PetitionItem
+                                                            )
+                                              ] ;
                                   rdfs:range seowon:Person ;
                                   rdfs:comment "청원 행위 또는 청원대상항목이 특정 인물을 제향 대상으로 삼는 관계 속성"@ko ;
                                   rdfs:label "제향하다"@ko .
